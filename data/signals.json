@@ -917,8 +917,8 @@
     "cve_ids": [
       "CVE-2026-133323"
     ],
-    "epss_score": 0.0731,
-    "epss_percentile": 0.9514,
+    "epss_score": 0.1242,
+    "epss_percentile": 0.9691,
     "ransomware_known": false
   },
   {
@@ -978,7 +978,7 @@
       "CVE-2023-25915"
     ],
     "epss_score": 0.0294,
-    "epss_percentile": 0.8787,
+    "epss_percentile": 0.8788,
     "ransomware_known": false
   },
   {
@@ -1128,7 +1128,7 @@
       "CVE-2026-133324"
     ],
     "epss_score": 0.0097,
-    "epss_percentile": 0.6081,
+    "epss_percentile": 0.608,
     "ransomware_known": false
   },
   {
@@ -1158,7 +1158,7 @@
       "CVE-2026-133275"
     ],
     "epss_score": 0.009,
-    "epss_percentile": 0.5782,
+    "epss_percentile": 0.5781,
     "ransomware_known": false
   },
   {
@@ -1695,8 +1695,8 @@
     "cve_ids": [
       "CVE-2026-76466"
     ],
-    "epss_score": 0.0112,
-    "epss_percentile": 0.6575,
+    "epss_score": 0.027,
+    "epss_percentile": 0.8668,
     "ransomware_known": false
   },
   {
@@ -1816,7 +1816,7 @@
       "CVE-2024-10441"
     ],
     "epss_score": 0.0276,
-    "epss_percentile": 0.8701,
+    "epss_percentile": 0.8702,
     "ransomware_known": true
   },
   {
@@ -1964,7 +1964,7 @@
       "CVE-2026-115731"
     ],
     "epss_score": 0.1258,
-    "epss_percentile": 0.9693,
+    "epss_percentile": 0.9694,
     "ransomware_known": false
   },
   {
@@ -2869,37 +2869,6 @@
   },
   {
     "id": "SIG-20260929-001",
-    "published_at": "2026-09-29",
-    "title": "Russia banned Armenian tomatoes. A fake Politico story blamed Europe",
-    "summary": "A fabricated claim reached eighteen languages in 29 hours, pushed by coordinated actors.",
-    "source_name": "DFRLab",
-    "source_tier": "OSINT",
-    "source_url": "https://dfrlab.org/2026/09/29/russia-banned-armenian-tomatoes-a-fake-politico-story-blamed-europe/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Transatlantic / Global"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20260929-002",
     "published_at": "2026-09-29",
     "title": "The Arctic: A critical operational theatre for hybrid threats",
     "summary": "The Arctic has emerged as an arena of great power competition, prompting Western powers to reassess their posture and vulnerabilities in the area. What are the main drivers of Russian and Chinese interest in the...",

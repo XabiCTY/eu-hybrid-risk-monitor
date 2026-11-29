@@ -1,9 +1,9 @@
 {
-  "last_ingest_utc": "2026-11-28T15:57:14Z",
-  "last_ingest_cet": "2026-11-28 16:57 CET",
-  "signals_total_30d": 82,
+  "last_ingest_utc": "2026-11-29T15:59:42Z",
+  "last_ingest_cet": "2026-11-29 16:59 CET",
+  "signals_total_30d": 81,
   "nis2_exposure_alerts": 4,
-  "hybrid_kinetic_count": 29,
+  "hybrid_kinetic_count": 28,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
@@ -42,9 +42,9 @@
       {
         "name": "Space",
         "count_7d": 2,
-        "count_30d": 3,
-        "weekly_baseline_30d": 0.7,
-        "delta_pct": 186,
+        "count_30d": 2,
+        "weekly_baseline_30d": 0.47,
+        "delta_pct": 326,
         "status": "BASELINE"
       },
       {
@@ -60,9 +60,9 @@
       {
         "name": "EU-Wide",
         "count_7d": 32,
-        "count_30d": 45,
-        "weekly_baseline_30d": 10.5,
-        "delta_pct": 205,
+        "count_30d": 44,
+        "weekly_baseline_30d": 10.27,
+        "delta_pct": 212,
         "status": "ELEVATED"
       },
       {
@@ -108,9 +108,9 @@
       {
         "name": "Transatlantic / Global",
         "count_7d": 24,
-        "count_30d": 37,
-        "weekly_baseline_30d": 8.63,
-        "delta_pct": 178,
+        "count_30d": 36,
+        "weekly_baseline_30d": 8.4,
+        "delta_pct": 186,
         "status": "ELEVATED"
       }
     ]
@@ -207,7 +207,7 @@
       "tier": "OSINT",
       "url": "https://dfrlab.org/feed/",
       "status": "OK",
-      "items_ingested": 3,
+      "items_ingested": 2,
       "error": null
     },
     {
