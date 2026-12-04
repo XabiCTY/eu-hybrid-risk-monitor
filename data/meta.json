@@ -1,14 +1,30 @@
 {
-  "last_ingest_utc": "2026-12-03T08:41:17Z",
-  "last_ingest_cet": "2026-12-03 09:41 CET",
-  "signals_total_30d": 75,
+  "last_ingest_utc": "2026-12-04T15:39:38Z",
+  "last_ingest_cet": "2026-12-04 16:39 CET",
+  "signals_total_30d": 84,
   "nis2_exposure_alerts": 9,
-  "hybrid_kinetic_count": 28,
+  "hybrid_kinetic_count": 30,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
       {
         "name": "Energy",
+        "count_7d": 3,
+        "count_30d": 3,
+        "weekly_baseline_30d": 0.7,
+        "delta_pct": 329,
+        "status": "ELEVATED"
+      },
+      {
+        "name": "Defense",
+        "count_7d": 18,
+        "count_30d": 19,
+        "weekly_baseline_30d": 4.43,
+        "delta_pct": 306,
+        "status": "ELEVATED"
+      },
+      {
+        "name": "Transport",
         "count_7d": 1,
         "count_30d": 1,
         "weekly_baseline_30d": 0.23,
@@ -16,27 +32,11 @@
         "status": "BASELINE"
       },
       {
-        "name": "Defense",
-        "count_7d": 13,
-        "count_30d": 14,
-        "weekly_baseline_30d": 3.27,
-        "delta_pct": 298,
-        "status": "ELEVATED"
-      },
-      {
-        "name": "Transport",
-        "count_7d": 0,
-        "count_30d": 0,
-        "weekly_baseline_30d": 0.0,
-        "delta_pct": 0,
-        "status": "QUIET"
-      },
-      {
         "name": "Digital",
-        "count_7d": 25,
-        "count_30d": 54,
-        "weekly_baseline_30d": 12.6,
-        "delta_pct": 98,
+        "count_7d": 29,
+        "count_30d": 56,
+        "weekly_baseline_30d": 13.07,
+        "delta_pct": 122,
         "status": "ELEVATED"
       },
       {
@@ -49,68 +49,68 @@
       },
       {
         "name": "Public Admin",
-        "count_7d": 11,
-        "count_30d": 16,
-        "weekly_baseline_30d": 3.73,
-        "delta_pct": 195,
+        "count_7d": 14,
+        "count_30d": 19,
+        "weekly_baseline_30d": 4.43,
+        "delta_pct": 216,
         "status": "ELEVATED"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 27,
-        "count_30d": 37,
-        "weekly_baseline_30d": 8.63,
-        "delta_pct": 213,
+        "count_7d": 34,
+        "count_30d": 43,
+        "weekly_baseline_30d": 10.03,
+        "delta_pct": 239,
         "status": "ELEVATED"
       },
       {
         "name": "Baltics & Nordics",
-        "count_7d": 1,
-        "count_30d": 2,
-        "weekly_baseline_30d": 0.47,
-        "delta_pct": 113,
+        "count_7d": 2,
+        "count_30d": 3,
+        "weekly_baseline_30d": 0.7,
+        "delta_pct": 186,
         "status": "BASELINE"
       },
       {
         "name": "Eastern Flank",
-        "count_7d": 5,
-        "count_30d": 6,
-        "weekly_baseline_30d": 1.4,
-        "delta_pct": 257,
+        "count_7d": 8,
+        "count_30d": 9,
+        "weekly_baseline_30d": 2.1,
+        "delta_pct": 281,
         "status": "ELEVATED"
       },
       {
         "name": "Western Europe",
-        "count_7d": 0,
-        "count_30d": 0,
-        "weekly_baseline_30d": 0.0,
-        "delta_pct": 0,
-        "status": "QUIET"
+        "count_7d": 1,
+        "count_30d": 1,
+        "weekly_baseline_30d": 0.23,
+        "delta_pct": 335,
+        "status": "BASELINE"
       },
       {
         "name": "Southern Europe & Med",
-        "count_7d": 0,
-        "count_30d": 0,
-        "weekly_baseline_30d": 0.0,
-        "delta_pct": 0,
-        "status": "QUIET"
+        "count_7d": 1,
+        "count_30d": 1,
+        "weekly_baseline_30d": 0.23,
+        "delta_pct": 335,
+        "status": "BASELINE"
       },
       {
         "name": "Subsea & Maritime",
-        "count_7d": 0,
-        "count_30d": 0,
-        "weekly_baseline_30d": 0.0,
-        "delta_pct": 0,
-        "status": "QUIET"
+        "count_7d": 1,
+        "count_30d": 1,
+        "weekly_baseline_30d": 0.23,
+        "delta_pct": 335,
+        "status": "BASELINE"
       },
       {
         "name": "Transatlantic / Global",
         "count_7d": 15,
-        "count_30d": 40,
-        "weekly_baseline_30d": 9.33,
-        "delta_pct": 61,
+        "count_30d": 39,
+        "weekly_baseline_30d": 9.1,
+        "delta_pct": 65,
         "status": "ELEVATED"
       }
     ]
@@ -118,15 +118,15 @@
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 3
+      "count": 9
+    },
+    {
+      "name": "China / PRC",
+      "count": 4
     },
     {
       "name": "Iran / IRGC",
       "count": 2
-    },
-    {
-      "name": "China / PRC",
-      "count": 1
     }
   ],
   "feeds_status": [
@@ -207,7 +207,7 @@
       "tier": "OSINT",
       "url": "https://dfrlab.org/feed/",
       "status": "OK",
-      "items_ingested": 2,
+      "items_ingested": 3,
       "error": null
     },
     {
@@ -215,7 +215,7 @@
       "tier": "Official",
       "url": "https://www.enisa.europa.eu/news",
       "status": "OK",
-      "items_ingested": 4,
+      "items_ingested": 5,
       "error": null
     },
     {
@@ -223,7 +223,7 @@
       "tier": "Official",
       "url": "https://www.eeas.europa.eu/eeas/press-material_en",
       "status": "OK",
-      "items_ingested": 3,
+      "items_ingested": 8,
       "error": null
     },
     {
