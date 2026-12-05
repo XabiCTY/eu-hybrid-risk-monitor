@@ -1,6 +1,68 @@
 [
   {
+    "id": "SIG-20261205-001",
+    "published_at": "2026-12-05",
+    "title": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+    "summary": "The European Union strongly condemns Russia's continued and systematic attacks against civilians and civilian infrastructure across Ukraine. Over the past days, Russian drones and missiles have struck residential...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/eeas/ukraine-statement-high-representative-behalf-eu-russias-continued-attacks-against-civilians-and_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "EU-Wide",
+      "Eastern Flank"
+    ],
+    "actors": [
+      "Russia / Kremlin"
+    ],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
     "id": "SIG-20261204-001",
+    "published_at": "2026-12-04",
+    "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+    "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-139934"
+    ],
+    "epss_score": 0.015,
+    "epss_percentile": 0.7515,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261204-002",
     "published_at": "2026-12-04",
     "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
     "summary": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
@@ -30,7 +92,68 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-002",
+    "id": "SIG-20261204-003",
+    "published_at": "2026-12-04",
+    "title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+    "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server....",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV",
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-80325"
+    ],
+    "epss_score": 0.007,
+    "epss_percentile": 0.5443,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261204-004",
+    "published_at": "2026-12-04",
+    "title": "CVE-2026-80326: Ping Identity PingIDM — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+    "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-80326"
+    ],
+    "epss_score": 0.006,
+    "epss_percentile": 0.5041,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261204-005",
     "published_at": "2026-12-04",
     "title": "Ondřej Ditrych on Putin's long game against Europe",
     "summary": "Ondřej Ditrych on Putin's long game against Europe marianna.liana… Fri, 12/04/2026 - 12:10 Ondřej Ditrych joined War on the Rocks ' 'Unspent Rounds' podcast to discuss Russia's long-term strategy in its war against...",
@@ -61,7 +184,97 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-003",
+    "id": "SIG-20261204-006",
+    "published_at": "2026-12-04",
+    "title": "Nvidia Affair: Bad Judgment and Washington’s Blind Spots",
+    "summary": "Jensen Huang's recklessness put US national security at risk. But on supply chains and decoupling, he is right.",
+    "source_name": "CEPA",
+    "source_tier": "Think Tank",
+    "source_url": "https://cepa.org/article/nvidia-affair-bad-judgment-and-washingtons-blind-spots/",
+    "domain": "hybrid_geo",
+    "vectors": [
+      "Espionage/Proxies"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261204-007",
+    "published_at": "2026-12-04",
+    "title": "AI’s Other Opportunity and Risk: Connecting the Chips",
+    "summary": "It’s not just processors that power artificial intelligence. It’s also connecting them.",
+    "source_name": "CEPA",
+    "source_tier": "Think Tank",
+    "source_url": "https://cepa.org/article/ais-other-opportunity-and-risk-connecting-the-chips/",
+    "domain": "hybrid_geo",
+    "vectors": [
+      "Espionage/Proxies"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2",
+      "EU AI Act"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261204-008",
+    "published_at": "2026-12-04",
+    "title": "Opening remarks by HR/VP Kaja Kallas at OSCE side event \"Russia’s Systematic Attacks on Ukraine’s Critical Energy Infrastructure: and Their Impact on the...",
+    "summary": "Russia’s war against Ukraine plays out on many levels. From the battlefields in Donbass, to the air war, to stolen children, ships smuggling Russian oil, to attempts to eradicate Ukraine’s culture. The weaponisation...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/opening-remarks-hrvp-kaja-kallas-osce-side-event-russias-systematic-attacks-ukraines-critical-energy_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Energy"
+    ],
+    "theaters": [
+      "Eastern Flank"
+    ],
+    "actors": [
+      "Russia / Kremlin"
+    ],
+    "regulations": [
+      "NIS2",
+      "CER"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261204-009",
     "published_at": "2026-12-04",
     "title": "Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems",
     "summary": "Today, the European Commission disbursed €1.79 billion to Ukraine, under €90 billion Ukraine Support Loan . The funding is provided in response to Ukraine's urgent military needs, as it continues to require...",
@@ -91,7 +304,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-004",
+    "id": "SIG-20261204-010",
     "published_at": "2026-12-04",
     "title": "Russia’s war in Ukraine: RSF continues to support Ukrainian media through a dedicated fund, IFRUM",
     "summary": "As winter approaches, and as Russian strikes continue to devastate Ukraine’s energy infrastructure as the full-scale invasion nears its fifth year, Reporters Without Borders (RSF) is again stepping up its support to...",
@@ -122,7 +335,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-005",
+    "id": "SIG-20261204-011",
     "published_at": "2026-12-04",
     "title": "The EU collaborates with the Royal Thai Navy to strengthen maritime Search and Rescue cooperation in Thailand",
     "summary": "3 December 2026 – The European Union (EU), through its EU-funded project, EUCRIMARIO, in cooperation with the Royal Thai Navy, brought together policy and operational representatives of the Thai national authorities...",
@@ -152,7 +365,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-006",
+    "id": "SIG-20261204-012",
     "published_at": "2026-12-04",
     "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
@@ -180,7 +393,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-007",
+    "id": "SIG-20261204-013",
     "published_at": "2026-12-04",
     "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
     "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
@@ -208,7 +421,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-008",
+    "id": "SIG-20261204-014",
     "published_at": "2026-12-04",
     "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
@@ -236,7 +449,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-009",
+    "id": "SIG-20261204-015",
     "published_at": "2026-12-04",
     "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
@@ -264,7 +477,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-010",
+    "id": "SIG-20261204-016",
     "published_at": "2026-12-04",
     "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une...",
@@ -292,7 +505,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-011",
+    "id": "SIG-20261204-017",
     "published_at": "2026-12-04",
     "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la...",
@@ -320,7 +533,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-012",
+    "id": "SIG-20261204-018",
     "published_at": "2026-12-04",
     "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données...",
@@ -348,7 +561,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-013",
+    "id": "SIG-20261204-019",
     "published_at": "2026-12-04",
     "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
     "summary": "Zimbra heeft meerdere kwetsbaarheden verholpen in Zimbra Collaboration Suite, specifiek in versies 10.1.0 tot en met 10.1.21. De kwetsbaarheden betreffen onder andere cross-site scripting (XSS), authorization bypass...",
@@ -376,7 +589,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261204-014",
+    "id": "SIG-20261204-020",
     "published_at": "2026-12-04",
     "title": "Rossella Marangio and Katarzyna Sidło's interactive Analysis featured in Moroccan media",
     "summary": "Rossella Marangio and Katarzyna Sidło's interactive Analysis featured in Moroccan media marianna.liana… Fri, 12/04/2026 - 13:59 Rossella Marangio and Katarzyna Sidło's interactive Analysis, 'Levers of influence...",
@@ -621,37 +834,6 @@
   {
     "id": "SIG-20261203-008",
     "published_at": "2026-12-03",
-    "title": "Opening remarks by HR/VP Kaja Kallas at OSCE side event “Russia’s Systematic Attacks on Ukraine’s Critical Energy Infrastructure: and Their Impact on the...",
-    "summary": "Russia’s war against Ukraine plays out on many levels. From the battlefields in Donbass, to the air war, to stolen children, ships smuggling Russian oil, to attempts to eradicate Ukraine’s culture. The weaponisation...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/eeas/opening-remarks-hrvp-kaja-kallas-osce-side-event-russias-systematic-attacks-ukraines-critical-energy_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Energy"
-    ],
-    "theaters": [
-      "Eastern Flank"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2",
-      "CER"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261203-009",
-    "published_at": "2026-12-03",
     "title": "Hybrid threats and emerging technologies – the future is not predetermined",
     "summary": "How should societies prepare for technology-driven hybrid threats?",
     "source_name": "Hybrid CoE",
@@ -679,7 +861,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261203-010",
+    "id": "SIG-20261203-009",
     "published_at": "2026-12-03",
     "title": "Western Balkans in focus: Hybrid threats on the rise",
     "summary": "What lessons can the Western Balkans offer in strengthening deterrence and resilience against hybrid threats?",
@@ -707,7 +889,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261203-011",
+    "id": "SIG-20261203-010",
     "published_at": "2026-12-03",
     "title": "NCSC-2026-0530 [1.00] [M/H] Kwetsbaarheden verholpen in Google Android",
     "summary": "Google heeft meerdere kwetsbaarheden verholpen in diverse Android-componenten, waaronder UriGrantsManagerService, Notification, Clipboard, WifiServiceImpl, RemoteViews, PackageInstallerService, en andere gerelateerde...",
@@ -735,7 +917,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261203-012",
+    "id": "SIG-20261203-011",
     "published_at": "2026-12-03",
     "title": "Cryptographic agility: part of your PQC migration",
     "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
@@ -763,7 +945,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261203-013",
+    "id": "SIG-20261203-012",
     "published_at": "2026-12-03",
     "title": "Financing the end of the digital divide",
     "summary": "Digital connectivity has become a strategic geopolitical contest shaping the future of the global internet. This report examines China’s global digital infrastructure investments and the ways that the United States...",
@@ -826,126 +1008,6 @@
   {
     "id": "SIG-20261202-002",
     "published_at": "2026-12-02",
-    "title": "US-Europe Relations: The LNG Edition",
-    "summary": "Poland’s growing role in processing and distributing liquified natural gas (LNG) could bind the US more closely to Central Europe long after today’s political leaders have gone.",
-    "source_name": "CEPA",
-    "source_tier": "Think Tank",
-    "source_url": "https://cepa.org/article/us-europe-relations-the-lng-edition/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Espionage/Proxies"
-    ],
-    "sectors": [
-      "Energy"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Eastern Flank"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2",
-      "CER"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-003",
-    "published_at": "2026-12-02",
-    "title": "US-Iranian Conflict Heats the Caspian",
-    "summary": "Another geographic area might provide a flashpoint between Iran and the US.",
-    "source_name": "CEPA",
-    "source_tier": "Think Tank",
-    "source_url": "https://cepa.org/article/us-iranian-conflict-heats-the-caspian/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Espionage/Proxies"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [
-      "Iran / IRGC"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-004",
-    "published_at": "2026-12-02",
-    "title": "Ukraine to open public tenders to EU businesses with EIB support for procurement platform Prozorro",
-    "summary": "Public tenders in Ukraine will be more accessible to businesses across Europe as a result of an agreement between the European Investment Bank (EIB) and Ukrainian procurement platform Prozorro. Under the accord, the...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/ukraine-open-public-tenders-eu-businesses-eib-support-procurement-platform-prozorro_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Space"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Eastern Flank"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-005",
-    "published_at": "2026-12-02",
-    "title": "On the path to the EU: Secretariat of the Verkhovna Rada of Ukraine presents Roadmap for institutional reform for 2027–2031",
-    "summary": "On 2 December in Kyiv, the Secretariat of the Verkhovna Rada of Ukraine presented its Strategic Executive Framework (SEF) for 2027–2031, developed with the support of Ukraine2EU, a flagship initiative of the European...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/path-eu-secretariat-verkhovna-rada-ukraine-presents-roadmap-institutional-reform-2027-2031_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Eastern Flank"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-006",
-    "published_at": "2026-12-02",
     "title": "NCSC-2026-0529 [1.00] [M/H] Kwetsbaarheid verholpen in Joomla",
     "summary": "Joomla Project heeft een kwetsbaarheid verholpen in Joomla, specifiek in de cache storage component. De kwetsbaarheid bevindt zich in de wijze waarop de bescherming headers worden afgehandeld binnen de cache storage...",
     "source_name": "NCSC-NL",
@@ -972,7 +1034,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261202-007",
+    "id": "SIG-20261202-003",
     "published_at": "2026-12-02",
     "title": "NCSC advises urgent action on migration to post-quantum cryptography",
     "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
@@ -1000,7 +1062,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261202-008",
+    "id": "SIG-20261202-004",
     "published_at": "2026-12-02",
     "title": "Outsourced IT? Make Cyber Essentials easier",
     "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
@@ -2128,36 +2190,6 @@
   {
     "id": "SIG-20261118-001",
     "published_at": "2026-11-18",
-    "title": "CVE-2026-40217: BerriAI LiteLLM — BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-    "summary": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "HIGH",
-    "cve_ids": [
-      "CVE-2026-40217"
-    ],
-    "epss_score": 0.8312,
-    "epss_percentile": 0.9968,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261118-002",
-    "published_at": "2026-11-18",
     "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
     "summary": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution...",
     "source_name": "CERT-EU",
@@ -2186,67 +2218,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261118-003",
-    "published_at": "2026-11-18",
-    "title": "CVE-2024-10441: Synology DiskStation Manager (DSM) — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-    "summary": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "HIGH",
-    "cve_ids": [
-      "CVE-2024-10441"
-    ],
-    "epss_score": 0.0309,
-    "epss_percentile": 0.8813,
-    "ransomware_known": true
-  },
-  {
-    "id": "SIG-20261118-004",
-    "published_at": "2026-11-18",
-    "title": "CVE-2026-90817: Vanderbilt University Research Electronic Data Capture (REDCap) — Vanderbilt University Research Electronic Data Capture (REDCap) Code...",
-    "summary": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-90817"
-    ],
-    "epss_score": 0.3758,
-    "epss_percentile": 0.9857,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261118-005",
+    "id": "SIG-20261118-002",
     "published_at": "2026-11-18",
     "title": "2026-022: Critical vulnerabilities in Nginx",
     "summary": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process. While researchers...",
@@ -2900,37 +2872,6 @@
       "EU-Wide"
     ],
     "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261005-001",
-    "published_at": "2026-10-05",
-    "title": "Bucha denial at UNGA and Nazi narratives justifying strikes on Ukraine",
-    "summary": "Kremlin FIMI recycles Bucha denial, child-trafficking claims and Nazi narratives to reverse blame and justify Russia’s actions in Ukraine.",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/bucha-denial-at-unga-and-nazi-narratives-justifying-strikes-on-ukraine/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "Eastern Flank",
-      "Transatlantic / Global"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
     "regulations": [
       "NIS2"
     ],
