@@ -1036,34 +1036,6 @@
   {
     "id": "SIG-20261202-003",
     "published_at": "2026-12-02",
-    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-    "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-    "source_name": "NCSC-UK",
-    "source_tier": "Official",
-    "source_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-004",
-    "published_at": "2026-12-02",
     "title": "Outsourced IT? Make Cyber Essentials easier",
     "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
     "source_name": "NCSC-UK",
@@ -1078,6 +1050,34 @@
     ],
     "theaters": [
       "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261202-004",
+    "published_at": "2026-12-02",
+    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+    "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+    "source_name": "NCSC-UK",
+    "source_tier": "Official",
+    "source_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
     ],
     "actors": [],
     "regulations": [
@@ -1120,6 +1120,34 @@
   {
     "id": "SIG-20261201-002",
     "published_at": "2026-12-01",
+    "title": "NCSC statement on recent post-quantum cryptography research",
+    "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography...",
+    "source_name": "NCSC-UK",
+    "source_tier": "Official",
+    "source_url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261201-003",
+    "published_at": "2026-12-01",
     "title": "A major step change in AI's offensive cyber capability demands a response",
     "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
     "source_name": "NCSC-UK",
@@ -1139,34 +1167,6 @@
     "regulations": [
       "NIS2",
       "EU AI Act"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261201-003",
-    "published_at": "2026-12-01",
-    "title": "NCSC statement on recent post-quantum cryptography research",
-    "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography...",
-    "source_name": "NCSC-UK",
-    "source_tier": "Official",
-    "source_url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
     ],
     "exposure": "LOW",
     "cve_ids": [],
@@ -1952,11 +1952,11 @@
   {
     "id": "SIG-20261124-004",
     "published_at": "2026-11-24",
-    "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-    "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+    "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+    "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
     "source_name": "NCSC-UK",
     "source_tier": "Official",
-    "source_url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+    "source_url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
     "domain": "cyber_kev",
     "vectors": [
       "Cyber/KEV"
