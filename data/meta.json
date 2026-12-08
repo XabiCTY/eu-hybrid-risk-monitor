@@ -1,26 +1,26 @@
 {
-  "last_ingest_utc": "2026-12-07T20:29:49Z",
-  "last_ingest_cet": "2026-12-07 21:29 CET",
-  "signals_total_30d": 82,
-  "nis2_exposure_alerts": 7,
-  "hybrid_kinetic_count": 27,
+  "last_ingest_utc": "2026-12-08T19:18:24Z",
+  "last_ingest_cet": "2026-12-08 20:18 CET",
+  "signals_total_30d": 84,
+  "nis2_exposure_alerts": 8,
+  "hybrid_kinetic_count": 28,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
       {
         "name": "Energy",
-        "count_7d": 2,
-        "count_30d": 2,
-        "weekly_baseline_30d": 0.47,
-        "delta_pct": 326,
+        "count_7d": 1,
+        "count_30d": 1,
+        "weekly_baseline_30d": 0.23,
+        "delta_pct": 335,
         "status": "BASELINE"
       },
       {
         "name": "Defense",
         "count_7d": 16,
-        "count_30d": 17,
-        "weekly_baseline_30d": 3.97,
-        "delta_pct": 303,
+        "count_30d": 19,
+        "weekly_baseline_30d": 4.43,
+        "delta_pct": 261,
         "status": "ELEVATED"
       },
       {
@@ -33,52 +33,52 @@
       },
       {
         "name": "Digital",
-        "count_7d": 30,
-        "count_30d": 56,
-        "weekly_baseline_30d": 13.07,
-        "delta_pct": 130,
+        "count_7d": 28,
+        "count_30d": 55,
+        "weekly_baseline_30d": 12.83,
+        "delta_pct": 118,
         "status": "ELEVATED"
       },
       {
         "name": "Space",
-        "count_7d": 0,
-        "count_30d": 0,
-        "weekly_baseline_30d": 0.0,
-        "delta_pct": 0,
-        "status": "QUIET"
+        "count_7d": 1,
+        "count_30d": 1,
+        "weekly_baseline_30d": 0.23,
+        "delta_pct": 335,
+        "status": "BASELINE"
       },
       {
         "name": "Public Admin",
-        "count_7d": 16,
-        "count_30d": 20,
-        "weekly_baseline_30d": 4.67,
-        "delta_pct": 243,
+        "count_7d": 18,
+        "count_30d": 24,
+        "weekly_baseline_30d": 5.6,
+        "delta_pct": 221,
         "status": "ELEVATED"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 34,
-        "count_30d": 42,
-        "weekly_baseline_30d": 9.8,
-        "delta_pct": 247,
+        "count_7d": 39,
+        "count_30d": 48,
+        "weekly_baseline_30d": 11.2,
+        "delta_pct": 248,
         "status": "ELEVATED"
       },
       {
         "name": "Baltics & Nordics",
+        "count_7d": 1,
+        "count_30d": 3,
+        "weekly_baseline_30d": 0.7,
+        "delta_pct": 43,
+        "status": "BASELINE"
+      },
+      {
+        "name": "Eastern Flank",
         "count_7d": 3,
         "count_30d": 4,
         "weekly_baseline_30d": 0.93,
         "delta_pct": 223,
-        "status": "ELEVATED"
-      },
-      {
-        "name": "Eastern Flank",
-        "count_7d": 6,
-        "count_30d": 7,
-        "weekly_baseline_30d": 1.63,
-        "delta_pct": 268,
         "status": "ELEVATED"
       },
       {
@@ -91,10 +91,10 @@
       },
       {
         "name": "Southern Europe & Med",
-        "count_7d": 2,
-        "count_30d": 2,
-        "weekly_baseline_30d": 0.47,
-        "delta_pct": 326,
+        "count_7d": 1,
+        "count_30d": 1,
+        "weekly_baseline_30d": 0.23,
+        "delta_pct": 335,
         "status": "BASELINE"
       },
       {
@@ -107,18 +107,18 @@
       },
       {
         "name": "Transatlantic / Global",
-        "count_7d": 14,
-        "count_30d": 36,
-        "weekly_baseline_30d": 8.4,
-        "delta_pct": 67,
-        "status": "ELEVATED"
+        "count_7d": 10,
+        "count_30d": 35,
+        "weekly_baseline_30d": 8.17,
+        "delta_pct": 22,
+        "status": "BASELINE"
       }
     ]
   },
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 11
+      "count": 9
     },
     {
       "name": "China / PRC",
@@ -171,7 +171,7 @@
       "tier": "Official",
       "url": "https://euvsdisinfo.eu/feed/",
       "status": "OK",
-      "items_ingested": 5,
+      "items_ingested": 6,
       "error": null
     },
     {
