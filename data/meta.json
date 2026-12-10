@@ -1,8 +1,8 @@
 {
-  "last_ingest_utc": "2026-12-09T22:02:19Z",
-  "last_ingest_cet": "2026-12-09 23:02 CET",
-  "signals_total_30d": 82,
-  "nis2_exposure_alerts": 7,
+  "last_ingest_utc": "2026-12-10T23:44:37Z",
+  "last_ingest_cet": "2026-12-11 00:44 CET",
+  "signals_total_30d": 86,
+  "nis2_exposure_alerts": 9,
   "hybrid_kinetic_count": 29,
   "briefs_count": 0,
   "tempo": {
@@ -17,10 +17,10 @@
       },
       {
         "name": "Defense",
-        "count_7d": 13,
-        "count_30d": 16,
-        "weekly_baseline_30d": 3.73,
-        "delta_pct": 249,
+        "count_7d": 14,
+        "count_30d": 17,
+        "weekly_baseline_30d": 3.97,
+        "delta_pct": 253,
         "status": "ELEVATED"
       },
       {
@@ -33,19 +33,19 @@
       },
       {
         "name": "Digital",
-        "count_7d": 35,
-        "count_30d": 57,
-        "weekly_baseline_30d": 13.3,
-        "delta_pct": 163,
+        "count_7d": 41,
+        "count_30d": 61,
+        "weekly_baseline_30d": 14.23,
+        "delta_pct": 188,
         "status": "ELEVATED"
       },
       {
         "name": "Space",
-        "count_7d": 1,
-        "count_30d": 1,
-        "weekly_baseline_30d": 0.23,
-        "delta_pct": 335,
-        "status": "BASELINE"
+        "count_7d": 0,
+        "count_30d": 0,
+        "weekly_baseline_30d": 0.0,
+        "delta_pct": 0,
+        "status": "QUIET"
       },
       {
         "name": "Public Admin",
@@ -59,10 +59,10 @@
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 35,
-        "count_30d": 45,
-        "weekly_baseline_30d": 10.5,
-        "delta_pct": 233,
+        "count_7d": 38,
+        "count_30d": 49,
+        "weekly_baseline_30d": 11.43,
+        "delta_pct": 232,
         "status": "ELEVATED"
       },
       {
@@ -75,18 +75,18 @@
       },
       {
         "name": "Eastern Flank",
-        "count_7d": 4,
-        "count_30d": 5,
-        "weekly_baseline_30d": 1.17,
-        "delta_pct": 242,
+        "count_7d": 3,
+        "count_30d": 4,
+        "weekly_baseline_30d": 0.93,
+        "delta_pct": 223,
         "status": "ELEVATED"
       },
       {
         "name": "Western Europe",
-        "count_7d": 1,
-        "count_30d": 1,
-        "weekly_baseline_30d": 0.23,
-        "delta_pct": 335,
+        "count_7d": 2,
+        "count_30d": 2,
+        "weekly_baseline_30d": 0.47,
+        "delta_pct": 326,
         "status": "BASELINE"
       },
       {
@@ -107,10 +107,10 @@
       },
       {
         "name": "Transatlantic / Global",
-        "count_7d": 15,
-        "count_30d": 34,
-        "weekly_baseline_30d": 7.93,
-        "delta_pct": 89,
+        "count_7d": 19,
+        "count_30d": 35,
+        "weekly_baseline_30d": 8.17,
+        "delta_pct": 133,
         "status": "ELEVATED"
       }
     ]
@@ -139,7 +139,7 @@
       "tier": "Official",
       "url": "https://cert.europa.eu/publications/security-advisories-rss",
       "status": "OK",
-      "items_ingested": 9,
+      "items_ingested": 10,
       "error": null
     },
     {
@@ -219,7 +219,7 @@
       "tier": "Official",
       "url": "https://www.eeas.europa.eu/eeas/press-material_en",
       "status": "OK",
-      "items_ingested": 5,
+      "items_ingested": 6,
       "error": null
     },
     {
