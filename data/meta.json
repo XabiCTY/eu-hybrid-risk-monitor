@@ -1,26 +1,26 @@
 {
-  "last_ingest_utc": "2026-12-10T23:44:37Z",
-  "last_ingest_cet": "2026-12-11 00:44 CET",
+  "last_ingest_utc": "2026-12-12T00:10:01Z",
+  "last_ingest_cet": "2026-12-12 01:10 CET",
   "signals_total_30d": 86,
   "nis2_exposure_alerts": 9,
-  "hybrid_kinetic_count": 29,
+  "hybrid_kinetic_count": 28,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
       {
         "name": "Energy",
-        "count_7d": 1,
-        "count_30d": 1,
-        "weekly_baseline_30d": 0.23,
-        "delta_pct": 335,
+        "count_7d": 2,
+        "count_30d": 2,
+        "weekly_baseline_30d": 0.47,
+        "delta_pct": 326,
         "status": "BASELINE"
       },
       {
         "name": "Defense",
-        "count_7d": 14,
-        "count_30d": 17,
-        "weekly_baseline_30d": 3.97,
-        "delta_pct": 253,
+        "count_7d": 10,
+        "count_30d": 16,
+        "weekly_baseline_30d": 3.73,
+        "delta_pct": 168,
         "status": "ELEVATED"
       },
       {
@@ -33,36 +33,36 @@
       },
       {
         "name": "Digital",
-        "count_7d": 41,
-        "count_30d": 61,
-        "weekly_baseline_30d": 14.23,
-        "delta_pct": 188,
+        "count_7d": 36,
+        "count_30d": 60,
+        "weekly_baseline_30d": 14.0,
+        "delta_pct": 157,
         "status": "ELEVATED"
       },
       {
         "name": "Space",
-        "count_7d": 0,
-        "count_30d": 0,
-        "weekly_baseline_30d": 0.0,
-        "delta_pct": 0,
-        "status": "QUIET"
+        "count_7d": 2,
+        "count_30d": 2,
+        "weekly_baseline_30d": 0.47,
+        "delta_pct": 326,
+        "status": "BASELINE"
       },
       {
         "name": "Public Admin",
-        "count_7d": 14,
-        "count_30d": 20,
-        "weekly_baseline_30d": 4.67,
-        "delta_pct": 200,
+        "count_7d": 10,
+        "count_30d": 18,
+        "weekly_baseline_30d": 4.2,
+        "delta_pct": 138,
         "status": "ELEVATED"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 38,
-        "count_30d": 49,
-        "weekly_baseline_30d": 11.43,
-        "delta_pct": 232,
+        "count_7d": 35,
+        "count_30d": 50,
+        "weekly_baseline_30d": 11.67,
+        "delta_pct": 200,
         "status": "ELEVATED"
       },
       {
@@ -75,27 +75,27 @@
       },
       {
         "name": "Eastern Flank",
-        "count_7d": 3,
-        "count_30d": 4,
-        "weekly_baseline_30d": 0.93,
-        "delta_pct": 223,
+        "count_7d": 4,
+        "count_30d": 5,
+        "weekly_baseline_30d": 1.17,
+        "delta_pct": 242,
         "status": "ELEVATED"
       },
       {
         "name": "Western Europe",
-        "count_7d": 2,
-        "count_30d": 2,
-        "weekly_baseline_30d": 0.47,
-        "delta_pct": 326,
-        "status": "BASELINE"
+        "count_7d": 3,
+        "count_30d": 3,
+        "weekly_baseline_30d": 0.7,
+        "delta_pct": 329,
+        "status": "ELEVATED"
       },
       {
         "name": "Southern Europe & Med",
-        "count_7d": 1,
+        "count_7d": 0,
         "count_30d": 1,
         "weekly_baseline_30d": 0.23,
-        "delta_pct": 335,
-        "status": "BASELINE"
+        "delta_pct": -100,
+        "status": "QUIET"
       },
       {
         "name": "Subsea & Maritime",
@@ -107,10 +107,10 @@
       },
       {
         "name": "Transatlantic / Global",
-        "count_7d": 19,
-        "count_30d": 35,
-        "weekly_baseline_30d": 8.17,
-        "delta_pct": 133,
+        "count_7d": 15,
+        "count_30d": 34,
+        "weekly_baseline_30d": 7.93,
+        "delta_pct": 89,
         "status": "ELEVATED"
       }
     ]
@@ -118,11 +118,7 @@
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 9
-    },
-    {
-      "name": "China / PRC",
-      "count": 1
+      "count": 10
     }
   ],
   "feeds_status": [
@@ -171,7 +167,7 @@
       "tier": "Official",
       "url": "https://euvsdisinfo.eu/feed/",
       "status": "OK",
-      "items_ingested": 5,
+      "items_ingested": 6,
       "error": null
     },
     {
@@ -203,7 +199,7 @@
       "tier": "OSINT",
       "url": "https://dfrlab.org/feed/",
       "status": "OK",
-      "items_ingested": 2,
+      "items_ingested": 1,
       "error": null
     },
     {
