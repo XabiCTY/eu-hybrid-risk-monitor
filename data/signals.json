@@ -84,8 +84,8 @@
     "cve_ids": [
       "CVE-2026-140097"
     ],
-    "epss_score": 0.0462,
-    "epss_percentile": 0.9214,
+    "epss_score": 0.0426,
+    "epss_percentile": 0.9157,
     "ransomware_known": false
   },
   {
@@ -720,7 +720,7 @@
       "CVE-2026-147577"
     ],
     "epss_score": 0.04,
-    "epss_percentile": 0.9106,
+    "epss_percentile": 0.9107,
     "ransomware_known": false
   },
   {
@@ -750,7 +750,7 @@
       "CVE-2026-0342"
     ],
     "epss_score": 0.0161,
-    "epss_percentile": 0.7719,
+    "epss_percentile": 0.772,
     "ransomware_known": false
   },
   {
@@ -1307,7 +1307,7 @@
       "CVE-2026-52910"
     ],
     "epss_score": 0.0066,
-    "epss_percentile": 0.535,
+    "epss_percentile": 0.5347,
     "ransomware_known": false
   },
   {
@@ -1664,7 +1664,7 @@
       "CVE-2026-80326"
     ],
     "epss_score": 0.0253,
-    "epss_percentile": 0.8569,
+    "epss_percentile": 0.857,
     "ransomware_known": false
   },
   {
@@ -1754,7 +1754,7 @@
       "CVE-2026-87887"
     ],
     "epss_score": 0.0483,
-    "epss_percentile": 0.9243,
+    "epss_percentile": 0.9244,
     "ransomware_known": false
   },
   {
@@ -2014,7 +2014,7 @@
       "CVE-2026-125160"
     ],
     "epss_score": 0.0092,
-    "epss_percentile": 0.6193,
+    "epss_percentile": 0.6194,
     "ransomware_known": false
   },
   {
@@ -2284,7 +2284,7 @@
       "CVE-2025-41450"
     ],
     "epss_score": 0.0509,
-    "epss_percentile": 0.9277,
+    "epss_percentile": 0.9278,
     "ransomware_known": false
   },
   {
@@ -2314,7 +2314,7 @@
       "CVE-2026-103406"
     ],
     "epss_score": 0.0182,
-    "epss_percentile": 0.7988,
+    "epss_percentile": 0.7989,
     "ransomware_known": false
   },
   {
@@ -2374,7 +2374,7 @@
       "CVE-2026-133275"
     ],
     "epss_score": 0.009,
-    "epss_percentile": 0.6143,
+    "epss_percentile": 0.6144,
     "ransomware_known": false
   },
   {

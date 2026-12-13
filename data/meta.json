@@ -1,7 +1,7 @@
 {
-  "last_ingest_utc": "2026-12-12T22:54:37Z",
-  "last_ingest_cet": "2026-12-12 23:54 CET",
-  "signals_total_30d": 87,
+  "last_ingest_utc": "2026-12-13T22:35:05Z",
+  "last_ingest_cet": "2026-12-13 23:35 CET",
+  "signals_total_30d": 86,
   "nis2_exposure_alerts": 11,
   "hybrid_kinetic_count": 28,
   "briefs_count": 0,
@@ -34,9 +34,9 @@
       {
         "name": "Digital",
         "count_7d": 36,
-        "count_30d": 60,
-        "weekly_baseline_30d": 14.0,
-        "delta_pct": 157,
+        "count_30d": 59,
+        "weekly_baseline_30d": 13.77,
+        "delta_pct": 161,
         "status": "ELEVATED"
       },
       {
@@ -60,9 +60,9 @@
       {
         "name": "EU-Wide",
         "count_7d": 35,
-        "count_30d": 50,
-        "weekly_baseline_30d": 11.67,
-        "delta_pct": 200,
+        "count_30d": 49,
+        "weekly_baseline_30d": 11.43,
+        "delta_pct": 206,
         "status": "ELEVATED"
       },
       {
