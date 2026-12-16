@@ -1,5 +1,272 @@
 [
   {
+    "id": "SIG-20261215-001",
+    "published_at": "2026-12-15",
+    "title": "CVE-2026-123903: Broadcom VMware vCenter Server — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+    "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-123903"
+    ],
+    "epss_score": 0.2071,
+    "epss_percentile": 0.9764,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-002",
+    "published_at": "2026-12-15",
+    "title": "CVE-2026-142119: ONLYOFFICE Workspace — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+    "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-142119"
+    ],
+    "epss_score": 0.0586,
+    "epss_percentile": 0.935,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-003",
+    "published_at": "2026-12-15",
+    "title": "US Confronts AI Surveillance",
+    "summary": "Congress is preparing to vote that will shape how the government may use artificial intelligence in surveillance.",
+    "source_name": "CEPA",
+    "source_tier": "Think Tank",
+    "source_url": "https://cepa.org/article/us-confronts-ai-surveillance/",
+    "domain": "hybrid_geo",
+    "vectors": [
+      "Espionage/Proxies"
+    ],
+    "sectors": [
+      "Public Admin"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2",
+      "EU AI Act"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-004",
+    "published_at": "2026-12-15",
+    "title": "EU Statement in response to the Current Issue raised by Ukraine on the ninety-third anniversary of Holodomor, OSCE Permanent Council No. 1588 - Vienna, 26...",
+    "summary": "EU Statement in response to the Current Issue raised by Ukraine on the ninety-third anniversary of Holodomor We mark the 93rd anniversary of the Holodomor, a brutal man-made famine caused by the heinous policies of...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-statement-response-current-issue-raised-ukraine-ninety-third-anniversary-holodomor-osce-permanent_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "Eastern Flank",
+      "Western Europe"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-005",
+    "published_at": "2026-12-15",
+    "title": "EU Statement on the Russian Federation’s ongoing aggression against Ukraine, OSCE Permanent Council No. 1588 - Vienna, 26 November 2026",
+    "summary": "EU Statement on the Russian Federation’s ongoing aggression against Ukraine The European Union condemns in the strongest possible terms Russia’s continuing war of aggression against Ukraine and its further escalation...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-statement-russian-federations-ongoing-aggression-against-ukraine-osce-permanent-council-no-1588_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "Eastern Flank",
+      "Western Europe"
+    ],
+    "actors": [
+      "Russia / Kremlin"
+    ],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-006",
+    "published_at": "2026-12-15",
+    "title": "EU Assistance to Ukraine (in U.S. Dollars)",
+    "summary": "The EU is Ukraine's largest and most consistent partner , surpassing the $300 billion mark in total support. We are in this fight to the finish – with an eye on the future. Ukraine’s future is the best guarantee of...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/delegations/united-states-america/eu-assistance-ukraine-us-dollars_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "EU-Wide",
+      "Eastern Flank"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-007",
+    "published_at": "2026-12-15",
+    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
+    "summary": "Trellix heeft meerdere kwetsbaarheden verholpen in HX Console versie 10.0.5. De kwetsbaarheden bevinden zich in Trellix HX Console 10.0.5. Eén betreft een server-side request forgery (SSRF) in een PDF-generatie...",
+    "source_name": "NCSC-NL",
+    "source_tier": "Official",
+    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-008",
+    "published_at": "2026-12-15",
+    "title": "NCSC-2026-0567 [1.00] [M/H] Kwetsbaarheden verholpen in HPE Networking Fabric Composer",
+    "summary": "Hewlett Packard Enterprise (HPE) heeft meerdere kwetsbaarheden verholpen in het product HPE Networking Fabric Composer voor versies 7.4.0 & 7.3.4 en lager. Hewlett Packard Enterprise (HPE) heeft 46 kwetsbaarheden...",
+    "source_name": "NCSC-NL",
+    "source_tier": "Official",
+    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0567",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261215-009",
+    "published_at": "2026-12-15",
+    "title": "Balkan Exodus Exposes Europe’s Underbelly",
+    "summary": "Like much of the Western Balkans, Bosnia and Herzegovina is losing people, productive capacity, and faith in the future, opening it to the influence of Europe's enemies.",
+    "source_name": "CEPA",
+    "source_tier": "Think Tank",
+    "source_url": "https://cepa.org/article/balkan-exodus-exposes-europes-underbelly/",
+    "domain": "hybrid_geo",
+    "vectors": [
+      "Influence"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "EU-Wide",
+      "Southern Europe & Med"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
     "id": "SIG-20261214-001",
     "published_at": "2026-12-14",
     "title": "I want to break free? Reducing geopolitical pressure on Europe's energy system",
@@ -94,6 +361,36 @@
   {
     "id": "SIG-20261214-004",
     "published_at": "2026-12-14",
+    "title": "Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states",
+    "summary": "The EU strongly condemns Russia’s intensified campaign of hybrid activity against the EU, its Member States and partners. Recent examples of what is a clear pattern of hostile activity include the attempted drone...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/delegations/china/statement-high-representative-behalf-eu-russias-intensifying-hybrid-activity-against-eu-and-its_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Defense"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [
+      "Russia / Kremlin"
+    ],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261214-005",
+    "published_at": "2026-12-14",
     "title": "EU Statement – UN Security Council: Maintenance of peace and security of Ukraine",
     "summary": "14 December 2026, New York - Statement on behalf of the European Union and its Member States by Ambassador H.E. Stavros Lambrinidis, Head of the Delegation of the European Union to the United Nations, at the UN...",
     "source_name": "EEAS",
@@ -112,36 +409,6 @@
       "Eastern Flank"
     ],
     "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261214-005",
-    "published_at": "2026-12-14",
-    "title": "Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states",
-    "summary": "The EU strongly condemns Russia’s intensified campaign of hybrid activity against the EU, its Member States and partners. Recent examples of what is a clear pattern of hostile activity include the attempted drone...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/statement-high-representative-behalf-eu-russias-intensifying-hybrid-activity-against-eu-and-its_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Defense"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
     "regulations": [
       "NIS2"
     ],
@@ -214,66 +481,6 @@
   {
     "id": "SIG-20261214-008",
     "published_at": "2026-12-14",
-    "title": "EU supports the operation of Ukraine’s Animal Register during wartime: six servers procured",
-    "summary": "The European Union (EU) has financed the procurement and delivery of six servers for the State Enterprise “Animal Identification and Registration Agency” . The new equipment will help restore and strengthen the...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/eu-supports-operation-ukraines-animal-register-during-wartime-six-servers-procured_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Eastern Flank"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261214-009",
-    "published_at": "2026-12-14",
-    "title": "A Side Event at the UN Water Conference: Experts talk EU – China Cooperation on Water",
-    "summary": "On 9th December 2026, in the occasion of the UN Water Conference, Abu Dhabi, a side event focused on EU - China Water Cooperation took place at EU Pavilion. Experts from the European Commission, EU Member States and...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/china/side-event-un-water-conference-experts-talk-eu-china-cooperation-water_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Transatlantic / Global"
-    ],
-    "actors": [
-      "China / PRC"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261214-010",
-    "published_at": "2026-12-14",
     "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
     "source_name": "CERT-FR / ANSSI",
@@ -300,7 +507,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261214-011",
+    "id": "SIG-20261214-009",
     "published_at": "2026-12-14",
     "title": "NCSC-2026-0566 [1.00] [M/H] Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
     "summary": "Citrix heeft twee kwetsbaarheden verholpen in NetScaler Console en NetScaler Console Agent. De kwetsbaarheden bevinden zich in versies van NetScaler Console 14.1 vóór 14.1-74.36. Een kwaadwillende kan de...",
@@ -322,35 +529,6 @@
       "NIS2"
     ],
     "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261212-001",
-    "published_at": "2026-12-12",
-    "title": "EUNAVFOR ASPIDES Commander’s Participation in INTERTANKO Maritime Security Meeting",
-    "summary": "On December 10, Rear Admiral Vasileios Gryparis, Commander of EUNAVFOR ASPIDES, participated in the INTERTANKO Hellenic Mediterranean Panel Meeting in Athens, providing the shipping industry with valuable insights...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/eunavfor-aspides/eunavfor-aspides-commanders-participation-intertanko-maritime-security-meeting_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Transport"
-    ],
-    "theaters": [
-      "Southern Europe & Med",
-      "Subsea & Maritime"
-    ],
-    "actors": [],
-    "regulations": [
-      "CER"
-    ],
-    "exposure": "MODERATE",
     "cve_ids": [],
     "epss_score": null,
     "epss_percentile": null,
@@ -382,8 +560,8 @@
     "cve_ids": [
       "CVE-2026-105519"
     ],
-    "epss_score": 0.5547,
-    "epss_percentile": 0.991,
+    "epss_score": 0.8794,
+    "epss_percentile": 0.9977,
     "ransomware_known": false
   },
   {
@@ -412,8 +590,8 @@
     "cve_ids": [
       "CVE-2026-140097"
     ],
-    "epss_score": 0.0426,
-    "epss_percentile": 0.9157,
+    "epss_score": 0.0478,
+    "epss_percentile": 0.9229,
     "ransomware_known": false
   },
   {
@@ -508,66 +686,6 @@
   {
     "id": "SIG-20261211-006",
     "published_at": "2026-12-11",
-    "title": "Serbia’s New Government: Making the Defense Industry Thrive",
-    "summary": "European rearmament offers opportunities to Serbia’s defense industry, but that requires a reassessment of Belgrade’s policy of geopolitical balancing.",
-    "source_name": "CEPA",
-    "source_tier": "Think Tank",
-    "source_url": "https://cepa.org/article/serbias-new-government-making-the-defense-industry-thrive/",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261211-007",
-    "published_at": "2026-12-11",
-    "title": "EU-China Join Forces to Formulate International Plastic Governance",
-    "summary": "On 7 December 2026, the EU‑China Workshop on Plastic Pollution Control and Product Eco‑Design took place in Beijing. Representatives from EU and Chinese research institutions, industry associations, NGOs and plastics...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/china/eu-china-join-forces-formulate-international-plastic-governance_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "China / PRC"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261211-008",
-    "published_at": "2026-12-11",
     "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
     "source_name": "CERT-FR / ANSSI",
@@ -594,7 +712,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-009",
+    "id": "SIG-20261211-007",
     "published_at": "2026-12-11",
     "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un...",
@@ -622,7 +740,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-010",
+    "id": "SIG-20261211-008",
     "published_at": "2026-12-11",
     "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de...",
@@ -650,7 +768,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-011",
+    "id": "SIG-20261211-009",
     "published_at": "2026-12-11",
     "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de...",
@@ -678,7 +796,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-012",
+    "id": "SIG-20261211-010",
     "published_at": "2026-12-11",
     "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à...",
@@ -706,7 +824,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-013",
+    "id": "SIG-20261211-011",
     "published_at": "2026-12-11",
     "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème...",
@@ -734,7 +852,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-014",
+    "id": "SIG-20261211-012",
     "published_at": "2026-12-11",
     "title": "NCSC-2026-0565 [1.00] [M/H] Kwetsbaarheden verholpen in GitLab Enterprise Edition door GitLab",
     "summary": "GitLab heeft meerdere kwetsbaarheden verholpen in GitLab Enterprise Edition (EE) versies variërend van 2.1 tot voor 19.4.12, 19.5 tot voor 19.5.10, en 19.6 tot voor 19.6.3. De kwetsbaarheden betreffen verschillende...",
@@ -762,7 +880,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-015",
+    "id": "SIG-20261211-013",
     "published_at": "2026-12-11",
     "title": "NCSC-2026-0564 [1.00] [M/H] Kwetsbaarheden verholpen in N-able N-central",
     "summary": "N-able heeft meerdere kwetsbaarheden verholpen in N-able N-central (versies voorafgaand aan 2026.4.1 HF5). De kwetsbaarheden betreffen verschillende onderdelen van N-able N-central. Een kwetsbaarheid in de device...",
@@ -790,7 +908,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-016",
+    "id": "SIG-20261211-014",
     "published_at": "2026-12-11",
     "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
     "summary": "SolarWinds heeft meerdere kwetsbaarheden verholpen in SolarWinds Web Help Desk. De kwetsbaarheden betreffen onder andere een beveiligingsprobleem waarbij niet-geauthenticeerde gebruikers gevoelige informatie kunnen...",
@@ -818,7 +936,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-017",
+    "id": "SIG-20261211-015",
     "published_at": "2026-12-11",
     "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
     "summary": "Microsoft heeft op 10 december 2026 buiten de reguliere beveiligingsupdatecyclus vijf aanvullende kwetsbaarheden bekendgemaakt. Voor twee van deze kwetsbaarheden heeft het NCSC reeds een advisory uitgebracht met een...",
@@ -846,7 +964,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261211-018",
+    "id": "SIG-20261211-016",
     "published_at": "2026-12-11",
     "title": "Putin’s Direct Line: scripted questions, familiar false claims",
     "summary": "From promises of victory to claims of Western aggression, Putin’s annual Q&A used familiar manipulation tactics to justify continuing the war.",
@@ -931,8 +1049,8 @@
     "cve_ids": [
       "CVE-2026-105519"
     ],
-    "epss_score": 0.5547,
-    "epss_percentile": 0.991,
+    "epss_score": 0.8794,
+    "epss_percentile": 0.9977,
     "ransomware_known": false
   },
   {
@@ -957,12 +1075,12 @@
     "regulations": [
       "NIS2"
     ],
-    "exposure": "MODERATE",
+    "exposure": "HIGH",
     "cve_ids": [
       "CVE-2026-136858"
     ],
-    "epss_score": 0.1079,
-    "epss_percentile": 0.9609,
+    "epss_score": 0.685,
+    "epss_percentile": 0.9936,
     "ransomware_known": false
   },
   {
@@ -992,7 +1110,7 @@
       "CVE-2026-147577"
     ],
     "epss_score": 0.04,
-    "epss_percentile": 0.9107,
+    "epss_percentile": 0.9099,
     "ransomware_known": false
   },
   {
@@ -1022,7 +1140,7 @@
       "CVE-2026-0342"
     ],
     "epss_score": 0.0161,
-    "epss_percentile": 0.772,
+    "epss_percentile": 0.7713,
     "ransomware_known": false
   },
   {
@@ -1057,36 +1175,6 @@
   {
     "id": "SIG-20261210-007",
     "published_at": "2026-12-10",
-    "title": "Cloud Conflict: The New Transatlantic Battlefield",
-    "summary": "Europe is stretching the Digital Markets Act into cloud services.",
-    "source_name": "CEPA",
-    "source_tier": "Think Tank",
-    "source_url": "https://cepa.org/article/cloud-conflict-the-new-transatlantic-battlefield/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Espionage/Proxies"
-    ],
-    "sectors": [
-      "Defense",
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261210-008",
-    "published_at": "2026-12-10",
     "title": "The Evolving Cyber-Hybrid Landscape – special edition of The Defence Horizon Journal",
     "summary": "The Evolving Cyber-Hybrid Landscape, a special edition of The Defence Horizon Journal, focuses on current trends in the cyber domain as part of the rapidly evolving hybrid threat landscape.",
     "source_name": "Hybrid CoE",
@@ -1113,7 +1201,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261210-009",
+    "id": "SIG-20261210-008",
     "published_at": "2026-12-10",
     "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
     "summary": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the...",
@@ -1141,7 +1229,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261210-010",
+    "id": "SIG-20261210-009",
     "published_at": "2026-12-10",
     "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
     "summary": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an...",
@@ -1169,69 +1257,13 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261210-011",
+    "id": "SIG-20261210-010",
     "published_at": "2026-12-10",
     "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
     "summary": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij...",
     "source_name": "NCSC-NL",
     "source_tier": "Official",
     "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261210-012",
-    "published_at": "2026-12-10",
-    "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
-    "summary": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en...",
-    "source_name": "NCSC-NL",
-    "source_tier": "Official",
-    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261210-013",
-    "published_at": "2026-12-10",
-    "title": "NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
-    "summary": "Palo Alto Networks heeft kwetsbaarheden met een CVSS-score van 8.3 en 8.6.verholpen, in PAN-OS software, specifiek voor PA-Series en VM-Series firewalls, evenals Panorama management platforms. De kwetsbaarheden...",
-    "source_name": "NCSC-NL",
-    "source_tier": "Official",
-    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559",
     "domain": "cyber_kev",
     "vectors": [
       "Cyber/KEV"
@@ -1342,7 +1374,7 @@
       "CVE-2026-145717"
     ],
     "epss_score": 0.1246,
-    "epss_percentile": 0.9645,
+    "epss_percentile": 0.9639,
     "ransomware_known": false
   },
   {
@@ -1372,7 +1404,7 @@
       "CVE-2026-131530"
     ],
     "epss_score": 0.0997,
-    "epss_percentile": 0.9585,
+    "epss_percentile": 0.9579,
     "ransomware_known": false
   },
   {
@@ -1401,8 +1433,8 @@
     "cve_ids": [
       "CVE-2026-144435"
     ],
-    "epss_score": 0.0249,
-    "epss_percentile": 0.8545,
+    "epss_score": 0.051,
+    "epss_percentile": 0.9272,
     "ransomware_known": false
   },
   {
@@ -1431,8 +1463,8 @@
     "cve_ids": [
       "CVE-2026-23871"
     ],
-    "epss_score": 0.0159,
-    "epss_percentile": 0.7686,
+    "epss_score": 0.0266,
+    "epss_percentile": 0.8641,
     "ransomware_known": false
   },
   {
@@ -1462,7 +1494,7 @@
       "CVE-2026-52910"
     ],
     "epss_score": 0.0066,
-    "epss_percentile": 0.5347,
+    "epss_percentile": 0.5342,
     "ransomware_known": false
   },
   {
@@ -1550,7 +1582,7 @@
       "CVE-2026-145693"
     ],
     "epss_score": 0.2379,
-    "epss_percentile": 0.9795,
+    "epss_percentile": 0.9791,
     "ransomware_known": false
   },
   {
@@ -1580,7 +1612,7 @@
       "CVE-2026-145693"
     ],
     "epss_score": 0.2379,
-    "epss_percentile": 0.9795,
+    "epss_percentile": 0.9791,
     "ransomware_known": false
   },
   {
@@ -1698,7 +1730,7 @@
       "CVE-2026-80325"
     ],
     "epss_score": 0.3244,
-    "epss_percentile": 0.9843,
+    "epss_percentile": 0.984,
     "ransomware_known": false
   },
   {
@@ -1727,8 +1759,8 @@
     "cve_ids": [
       "CVE-2026-139934"
     ],
-    "epss_score": 0.0973,
-    "epss_percentile": 0.9577,
+    "epss_score": 0.1168,
+    "epss_percentile": 0.9623,
     "ransomware_known": false
   },
   {
@@ -1758,7 +1790,7 @@
       "CVE-2026-80326"
     ],
     "epss_score": 0.0253,
-    "epss_percentile": 0.857,
+    "epss_percentile": 0.8563,
     "ransomware_known": false
   },
   {
@@ -1848,7 +1880,7 @@
       "CVE-2026-87887"
     ],
     "epss_score": 0.0483,
-    "epss_percentile": 0.9244,
+    "epss_percentile": 0.9236,
     "ransomware_known": false
   },
   {
@@ -1969,34 +2001,6 @@
   {
     "id": "SIG-20261202-001",
     "published_at": "2026-12-02",
-    "title": "Outsourced IT? Make Cyber Essentials easier",
-    "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-    "source_name": "NCSC-UK",
-    "source_tier": "Official",
-    "source_url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-002",
-    "published_at": "2026-12-02",
     "title": "NCSC advises urgent action on migration to post-quantum cryptography",
     "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
     "source_name": "NCSC-UK",
@@ -2023,13 +2027,13 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261201-001",
-    "published_at": "2026-12-01",
-    "title": "A major step change in AI's offensive cyber capability demands a response",
-    "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+    "id": "SIG-20261202-002",
+    "published_at": "2026-12-02",
+    "title": "Outsourced IT? Make Cyber Essentials easier",
+    "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
     "source_name": "NCSC-UK",
     "source_tier": "Official",
-    "source_url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+    "source_url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
     "domain": "cyber_kev",
     "vectors": [
       "Cyber/KEV"
@@ -2042,8 +2046,35 @@
     ],
     "actors": [],
     "regulations": [
-      "NIS2",
-      "EU AI Act"
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261201-001",
+    "published_at": "2026-12-01",
+    "title": "NCSC statement on recent post-quantum cryptography research",
+    "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography...",
+    "source_name": "NCSC-UK",
+    "source_tier": "Official",
+    "source_url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
     ],
     "exposure": "LOW",
     "cve_ids": [],
@@ -2078,7 +2109,7 @@
       "CVE-2026-61500"
     ],
     "epss_score": 0.5325,
-    "epss_percentile": 0.9906,
+    "epss_percentile": 0.9902,
     "ransomware_known": false
   },
   {
@@ -2108,7 +2139,7 @@
       "CVE-2026-125160"
     ],
     "epss_score": 0.0092,
-    "epss_percentile": 0.6195,
+    "epss_percentile": 0.6191,
     "ransomware_known": false
   },
   {
@@ -2168,7 +2199,7 @@
       "CVE-2026-136716"
     ],
     "epss_score": 0.5534,
-    "epss_percentile": 0.991,
+    "epss_percentile": 0.9907,
     "ransomware_known": false
   },
   {
@@ -2198,7 +2229,7 @@
       "CVE-2026-120705"
     ],
     "epss_score": 0.4019,
-    "epss_percentile": 0.9873,
+    "epss_percentile": 0.9869,
     "ransomware_known": false
   },
   {
@@ -2227,8 +2258,8 @@
     "cve_ids": [
       "CVE-2026-129243"
     ],
-    "epss_score": 0.3674,
-    "epss_percentile": 0.986,
+    "epss_score": 0.3851,
+    "epss_percentile": 0.9863,
     "ransomware_known": false
   },
   {
@@ -2258,7 +2289,7 @@
       "CVE-2026-133469"
     ],
     "epss_score": 0.3332,
-    "epss_percentile": 0.9847,
+    "epss_percentile": 0.9844,
     "ransomware_known": false
   },
   {
@@ -2288,7 +2319,7 @@
       "CVE-2023-25915"
     ],
     "epss_score": 0.2832,
-    "epss_percentile": 0.9823,
+    "epss_percentile": 0.9819,
     "ransomware_known": false
   },
   {
@@ -2318,7 +2349,7 @@
       "CVE-2023-25914"
     ],
     "epss_score": 0.2205,
-    "epss_percentile": 0.9781,
+    "epss_percentile": 0.9777,
     "ransomware_known": false
   },
   {
@@ -2348,7 +2379,7 @@
       "CVE-2025-41450"
     ],
     "epss_score": 0.0509,
-    "epss_percentile": 0.9278,
+    "epss_percentile": 0.9271,
     "ransomware_known": false
   },
   {
@@ -2378,67 +2409,7 @@
       "CVE-2026-103406"
     ],
     "epss_score": 0.0182,
-    "epss_percentile": 0.7989,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261125-006",
-    "published_at": "2026-11-25",
-    "title": "CVE-2026-133324: Mitel MiCollab — Mitel MiCollab Not Failing Securely Vulnerability",
-    "summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-133324"
-    ],
-    "epss_score": 0.0097,
-    "epss_percentile": 0.637,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261125-007",
-    "published_at": "2026-11-25",
-    "title": "CVE-2026-133275: Mitel MiCollab — Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-    "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-133275"
-    ],
-    "epss_score": 0.009,
-    "epss_percentile": 0.6144,
+    "epss_percentile": 0.7981,
     "ransomware_known": false
   },
   {
@@ -2497,8 +2468,8 @@
     "cve_ids": [
       "CVE-2026-114938"
     ],
-    "epss_score": 0.633,
-    "epss_percentile": 0.9926,
+    "epss_score": 0.7254,
+    "epss_percentile": 0.9946,
     "ransomware_known": false
   },
   {
@@ -2934,35 +2905,6 @@
     ],
     "epss_score": 1.0,
     "epss_percentile": 1.0,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261016-001",
-    "published_at": "2026-10-16",
-    "title": "Sweden sweeps the winning title of the European Cybersecurity Challenge",
-    "summary": "For this 2026 edition, Germany was granted the honour to host the challenge this year. National cybersecurity teams made up of 10 best talents aged between 14 and 25 met in the city of Bochum to network and cooperate...",
-    "source_name": "ENISA",
-    "source_tier": "Official",
-    "source_url": "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Baltics & Nordics",
-      "Western Europe"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
     "ransomware_known": false
   }
 ]
