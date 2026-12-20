@@ -1,9 +1,9 @@
 {
-  "last_ingest_utc": "2026-12-19T12:56:06Z",
-  "last_ingest_cet": "2026-12-19 13:56 CET",
-  "signals_total_30d": 87,
-  "nis2_exposure_alerts": 10,
-  "hybrid_kinetic_count": 26,
+  "last_ingest_utc": "2026-12-20T13:01:51Z",
+  "last_ingest_cet": "2026-12-20 14:01 CET",
+  "signals_total_30d": 75,
+  "nis2_exposure_alerts": 6,
+  "hybrid_kinetic_count": 20,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
@@ -17,26 +17,26 @@
       },
       {
         "name": "Defense",
-        "count_7d": 17,
-        "count_30d": 22,
-        "weekly_baseline_30d": 5.13,
-        "delta_pct": 231,
+        "count_7d": 15,
+        "count_30d": 20,
+        "weekly_baseline_30d": 4.67,
+        "delta_pct": 221,
         "status": "ELEVATED"
       },
       {
         "name": "Transport",
-        "count_7d": 1,
-        "count_30d": 1,
-        "weekly_baseline_30d": 0.23,
-        "delta_pct": 335,
+        "count_7d": 2,
+        "count_30d": 2,
+        "weekly_baseline_30d": 0.47,
+        "delta_pct": 326,
         "status": "BASELINE"
       },
       {
         "name": "Digital",
-        "count_7d": 48,
-        "count_30d": 59,
-        "weekly_baseline_30d": 13.77,
-        "delta_pct": 249,
+        "count_7d": 46,
+        "count_30d": 52,
+        "weekly_baseline_30d": 12.13,
+        "delta_pct": 279,
         "status": "ELEVATED"
       },
       {
@@ -49,20 +49,20 @@
       },
       {
         "name": "Public Admin",
-        "count_7d": 12,
-        "count_30d": 20,
-        "weekly_baseline_30d": 4.67,
-        "delta_pct": 157,
+        "count_7d": 10,
+        "count_30d": 14,
+        "weekly_baseline_30d": 3.27,
+        "delta_pct": 206,
         "status": "ELEVATED"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 29,
-        "count_30d": 46,
-        "weekly_baseline_30d": 10.73,
-        "delta_pct": 170,
+        "count_7d": 26,
+        "count_30d": 34,
+        "weekly_baseline_30d": 7.93,
+        "delta_pct": 228,
         "status": "ELEVATED"
       },
       {
@@ -118,7 +118,7 @@
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 12
+      "count": 7
     },
     {
       "name": "China / PRC",
@@ -142,9 +142,9 @@
       "name": "CERT-EU",
       "tier": "Official",
       "url": "https://cert.europa.eu/publications/security-advisories-rss",
-      "status": "OK",
-      "items_ingested": 10,
-      "error": null
+      "status": "ERROR",
+      "items_ingested": 0,
+      "error": "ConnectionError: HTTPSConnectionPool(host='media.cert.europa.eu', port=443): Max retries exceeded with url: /rss.xml (Caused by NameResolutionError(\"HTTPSCon"
     },
     {
       "name": "CERT-FR / ANSSI",
@@ -174,9 +174,9 @@
       "name": "EUvsDisinfo",
       "tier": "Official",
       "url": "https://euvsdisinfo.eu/feed/",
-      "status": "OK",
-      "items_ingested": 6,
-      "error": null
+      "status": "ERROR",
+      "items_ingested": 0,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://euvsdisinfo.eu/feed/"
     },
     {
       "name": "EUISS",
