@@ -1,6 +1,125 @@
 [
   {
+    "id": "SIG-20261222-001",
+    "published_at": "2026-12-22",
+    "title": "Looking back on 2026: Comprehensive Security & Resilience Conference",
+    "summary": "Watch the highlights of the September conference in Yerevan. On 17 and 18 September 2026, EUPM Armenia took part in the international conference \"Comprehensive Security & Resilience 2026\" in Yerevan, organised by the...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/eupm-armenia/looking-back-2026-comprehensive-security-resilience-conference_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
     "id": "SIG-20261221-001",
+    "published_at": "2026-12-21",
+    "title": "Russian Sportswashing: A Test of Allied Teamwork",
+    "summary": "The European Union’s ban on sportsmen and women competing under the Russian flag is a vital test of unity, consistency, and support for Ukraine.",
+    "source_name": "CEPA",
+    "source_tier": "Think Tank",
+    "source_url": "https://cepa.org/article/russian-sportswashing-a-test-of-allied-teamwork/",
+    "domain": "hybrid_geo",
+    "vectors": [
+      "Espionage/Proxies"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "EU-Wide",
+      "Eastern Flank"
+    ],
+    "actors": [
+      "Russia / Kremlin"
+    ],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261221-002",
+    "published_at": "2026-12-21",
+    "title": "Mapping the Brussels Effect",
+    "summary": "European Union digital regulations are spreading across the globe. CEPA is mapping where similar rules have been adopted or are under consideration, starting with the Digital Markets Act.",
+    "source_name": "CEPA",
+    "source_tier": "Think Tank",
+    "source_url": "https://cepa.org/comprehensive-reports/the-brussels-effect-goes-global/",
+    "domain": "hybrid_geo",
+    "vectors": [
+      "Espionage/Proxies"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide",
+      "Western Europe"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261221-003",
+    "published_at": "2026-12-21",
+    "title": "Biotech at Sub-Zero: After Action Report",
+    "summary": "In a strategic exercise in coordination with the National Security Commission on Biotechnology, CEPA convened experts to consider the implications of rapidly increasing biotechnology capabilities and closer...",
+    "source_name": "CEPA",
+    "source_tier": "Think Tank",
+    "source_url": "https://cepa.org/comprehensive-reports/biotech-at-sub-zero-after-action-report/",
+    "domain": "hybrid_geo",
+    "vectors": [
+      "Espionage/Proxies"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261221-004",
     "published_at": "2026-12-21",
     "title": "Support to Ukrainian farmers in the face of Russian attacks: The European Union through Lithuanian International Partnerships Center | CPVA delivers...",
     "summary": "Backed by EUR 1.5 million rapid response funding from the European Union, the Lithuanian International Partnerships Center | CPVA has launched the delivery of 2,872 specialized grain storage sleeves to Ukrainian...",
@@ -32,7 +151,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261221-002",
+    "id": "SIG-20261221-005",
     "published_at": "2026-12-21",
     "title": "EU Statement on the Russian Federation’s ongoing aggression against Ukraine, OSCE Permanent Council No. 1591 - Vienna, 17 December 2026",
     "summary": "EU Statement on the Russian Federation’s ongoing aggression against Ukraine The European Union condemns in the strongest possible terms Russia’s continuing war of aggression against Ukraine and its further escalation...",
@@ -64,7 +183,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261221-003",
+    "id": "SIG-20261221-006",
     "published_at": "2026-12-21",
     "title": "2026-029: Critical Vulnerability in Keycloak",
     "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability...",
@@ -92,7 +211,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261221-004",
+    "id": "SIG-20261221-007",
     "published_at": "2026-12-21",
     "title": "China’s Influence in Hungary and Serbia May Survive Electoral Earthquakes",
     "summary": "New governments must find a way to maintain jobs and investment while easing popular concerns about Chinese corporate misbehavior.",
@@ -122,7 +241,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261221-005",
+    "id": "SIG-20261221-008",
     "published_at": "2026-12-21",
     "title": "Prague-branded website repackages pro-Russian narratives from Moldova for English-speaking audiences",
     "summary": "An English-language website that portrays itself as a Prague-based independent news platform shows direct technical, operational, and analytical ties to GovoritMD, acting as a European-style outlet amplifying a media...",
@@ -264,8 +383,8 @@
     "cve_ids": [
       "CVE-2026-146888"
     ],
-    "epss_score": 0.0408,
-    "epss_percentile": 0.9123,
+    "epss_score": 0.0384,
+    "epss_percentile": 0.907,
     "ransomware_known": false
   },
   {
@@ -294,8 +413,8 @@
     "cve_ids": [
       "CVE-2026-152079"
     ],
-    "epss_score": 0.035,
-    "epss_percentile": 0.8979,
+    "epss_score": 0.0346,
+    "epss_percentile": 0.8968,
     "ransomware_known": false
   },
   {
@@ -324,8 +443,8 @@
     "cve_ids": [
       "CVE-2026-146859"
     ],
-    "epss_score": 0.034,
-    "epss_percentile": 0.8949,
+    "epss_score": 0.0316,
+    "epss_percentile": 0.887,
     "ransomware_known": false
   },
   {
@@ -354,8 +473,8 @@
     "cve_ids": [
       "CVE-2026-155112"
     ],
-    "epss_score": 0.0329,
-    "epss_percentile": 0.8914,
+    "epss_score": 0.0313,
+    "epss_percentile": 0.8857,
     "ransomware_known": false
   },
   {
@@ -384,8 +503,8 @@
     "cve_ids": [
       "CVE-2026-146868"
     ],
-    "epss_score": 0.0209,
-    "epss_percentile": 0.8269,
+    "epss_score": 0.0245,
+    "epss_percentile": 0.8528,
     "ransomware_known": false
   },
   {
@@ -414,8 +533,8 @@
     "cve_ids": [
       "CVE-2026-155111"
     ],
-    "epss_score": 0.0177,
-    "epss_percentile": 0.7937,
+    "epss_score": 0.0174,
+    "epss_percentile": 0.79,
     "ransomware_known": false
   },
   {
@@ -444,8 +563,8 @@
     "cve_ids": [
       "CVE-2026-146857"
     ],
-    "epss_score": 0.0165,
-    "epss_percentile": 0.7784,
+    "epss_score": 0.0149,
+    "epss_percentile": 0.7551,
     "ransomware_known": false
   },
   {
@@ -474,8 +593,8 @@
     "cve_ids": [
       "CVE-2026-146879"
     ],
-    "epss_score": 0.0157,
-    "epss_percentile": 0.7677,
+    "epss_score": 0.0138,
+    "epss_percentile": 0.7359,
     "ransomware_known": false
   },
   {
@@ -504,8 +623,8 @@
     "cve_ids": [
       "CVE-2026-152070"
     ],
-    "epss_score": 0.0112,
-    "epss_percentile": 0.6799,
+    "epss_score": 0.01,
+    "epss_percentile": 0.6463,
     "ransomware_known": false
   },
   {
@@ -536,7 +655,7 @@
       "CVE-2026-149567"
     ],
     "epss_score": 0.0073,
-    "epss_percentile": 0.5621,
+    "epss_percentile": 0.562,
     "ransomware_known": false
   },
   {
@@ -565,8 +684,8 @@
     "cve_ids": [
       "CVE-2026-155117"
     ],
-    "epss_score": 0.0064,
-    "epss_percentile": 0.5241,
+    "epss_score": 0.0057,
+    "epss_percentile": 0.4865,
     "ransomware_known": false
   },
   {
@@ -691,35 +810,6 @@
   {
     "id": "SIG-20261218-017",
     "published_at": "2026-12-18",
-    "title": "Defense to Offense: Leveraging Uncrewed Systems for NATO’s Eastern Flank",
-    "summary": "A drone’s price tells NATO what it costs to buy one. It tells planners much less about whether a unit can afford to lose one.",
-    "source_name": "CEPA",
-    "source_tier": "Think Tank",
-    "source_url": "https://cepa.org/comprehensive-reports/defense-to-offense-leveraging-uncrewed-systems-for-natos-eastern-flank/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Espionage/Proxies"
-    ],
-    "sectors": [
-      "Defense"
-    ],
-    "theaters": [
-      "Eastern Flank",
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261218-018",
-    "published_at": "2026-12-18",
     "title": "Iran: Statement by the Spokesperson",
     "summary": "Iran’s attacks against commercial vessels, with at least eight ships reportedly struck in a single day, are unacceptable and constitute a serious threat to maritime security and freedom of navigation. We urge Iran to...",
     "source_name": "EEAS",
@@ -748,7 +838,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-019",
+    "id": "SIG-20261218-018",
     "published_at": "2026-12-18",
     "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
     "summary": "Today, the EU and Ukraine took another important step in the accession process by opening negotiations on the remaining two clusters: \" green agenda and sustainable connectivity\" and \"resources, agriculture and...",
@@ -778,7 +868,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-020",
+    "id": "SIG-20261218-019",
     "published_at": "2026-12-18",
     "title": "Questions and Answers on the 22nd package of sanctions against Russia",
     "summary": "Why have ports and airports in Russia been listed? To further restrict Russia's ability to sustain its war economy, the package introduces more transaction bans on critical infrastructure — targeting ports and...",
@@ -810,7 +900,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-021",
+    "id": "SIG-20261218-020",
     "published_at": "2026-12-18",
     "title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
     "summary": "Today, the European Commission has disbursed €2.9 billion to Ukraine to address financing needs and maintain the functioning of the country's public administration, as it continues to defend itself against Russia's...",
@@ -842,38 +932,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-022",
-    "published_at": "2026-12-18",
-    "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
-    "summary": "Today, the Council adopted the 22nd package of restrictive measures, reaffirming the EU’s determination to step up pressure on Russia to end its brutal war of aggression against Ukraine and engage in meaningful...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/22nd-package-sanctions-eu-extends-sanctions-three-more-years-and-cuts-russias-financial-networks_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Space"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Eastern Flank"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "EU Sanctions"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261218-023",
+    "id": "SIG-20261218-021",
     "published_at": "2026-12-18",
     "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
     "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
@@ -901,7 +960,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-024",
+    "id": "SIG-20261218-022",
     "published_at": "2026-12-18",
     "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
     "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
@@ -929,7 +988,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-025",
+    "id": "SIG-20261218-023",
     "published_at": "2026-12-18",
     "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
     "summary": "Red Hat heeft een kwetsbaarheid verholpen in Keycloak. De kwetsbaarheid bevindt zich in de afhandeling van de identity provider broker login flow, waarbij Keycloak niet bijhoudt welke gebruiker de flow heeft...",
@@ -957,7 +1016,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-026",
+    "id": "SIG-20261218-024",
     "published_at": "2026-12-18",
     "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
     "summary": "Node.js Foundation heeft een kwetsbaarheid verholpen in Node.js versies 26.x en 27.x. De kwetsbaarheid betreft een use-after-free in de JSON parser van de V8 JavaScript-engine. Een niet-geauthenticeerde aanvaller kan...",
@@ -985,7 +1044,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-027",
+    "id": "SIG-20261218-025",
     "published_at": "2026-12-18",
     "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
     "summary": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere...",
@@ -1013,7 +1072,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-028",
+    "id": "SIG-20261218-026",
     "published_at": "2026-12-18",
     "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
     "summary": "Ping Identity heeft een kwetsbaarheid verholpen in PingAM. De kwetsbaarheid treft standaard, niet-geharde self-hosted omgevingen van PingAM, waaronder standalone PingAM met PingIDM en ForgeOps-omgevingen, als...",
@@ -1043,6 +1102,36 @@
   {
     "id": "SIG-20261217-001",
     "published_at": "2026-12-17",
+    "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-133146"
+    ],
+    "epss_score": 0.0287,
+    "epss_percentile": 0.8758,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261217-002",
+    "published_at": "2026-12-17",
     "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
     "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands....",
     "source_name": "CISA KEV",
@@ -1067,37 +1156,7 @@
       "CVE-2026-151754"
     ],
     "epss_score": 0.0278,
-    "epss_percentile": 0.8716,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261217-002",
-    "published_at": "2026-12-17",
-    "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-133146"
-    ],
-    "epss_score": 0.0271,
-    "epss_percentile": 0.8681,
+    "epss_percentile": 0.8717,
     "ransomware_known": false
   },
   {
@@ -1127,7 +1186,7 @@
       "CVE-2026-154269"
     ],
     "epss_score": 0.0169,
-    "epss_percentile": 0.7831,
+    "epss_percentile": 0.7833,
     "ransomware_known": false
   },
   {
@@ -1506,7 +1565,7 @@
       "CVE-2024-38474"
     ],
     "epss_score": 0.0445,
-    "epss_percentile": 0.9188,
+    "epss_percentile": 0.9189,
     "ransomware_known": false
   },
   {
@@ -1536,7 +1595,7 @@
       "CVE-2025-4576"
     ],
     "epss_score": 0.0351,
-    "epss_percentile": 0.898,
+    "epss_percentile": 0.8981,
     "ransomware_known": false
   },
   {
@@ -1566,7 +1625,7 @@
       "CVE-2022-26771"
     ],
     "epss_score": 0.028,
-    "epss_percentile": 0.8723,
+    "epss_percentile": 0.8725,
     "ransomware_known": false
   },
   {
@@ -1596,7 +1655,7 @@
       "CVE-2022-32793"
     ],
     "epss_score": 0.0225,
-    "epss_percentile": 0.8385,
+    "epss_percentile": 0.8387,
     "ransomware_known": false
   },
   {
@@ -1626,7 +1685,7 @@
       "CVE-2024-3157"
     ],
     "epss_score": 0.0189,
-    "epss_percentile": 0.8074,
+    "epss_percentile": 0.8076,
     "ransomware_known": false
   },
   {
@@ -1656,7 +1715,7 @@
       "CVE-2026-58073"
     ],
     "epss_score": 0.0163,
-    "epss_percentile": 0.7756,
+    "epss_percentile": 0.7759,
     "ransomware_known": false
   },
   {
@@ -1686,7 +1745,7 @@
       "CVE-2025-46337"
     ],
     "epss_score": 0.016,
-    "epss_percentile": 0.7717,
+    "epss_percentile": 0.7719,
     "ransomware_known": false
   },
   {
@@ -1716,7 +1775,7 @@
       "CVE-2026-58072"
     ],
     "epss_score": 0.0144,
-    "epss_percentile": 0.7472,
+    "epss_percentile": 0.7474,
     "ransomware_known": false
   },
   {
@@ -1746,7 +1805,7 @@
       "CVE-2026-120017"
     ],
     "epss_score": 0.013,
-    "epss_percentile": 0.7208,
+    "epss_percentile": 0.7211,
     "ransomware_known": false
   },
   {
@@ -1776,71 +1835,11 @@
       "CVE-2026-41225"
     ],
     "epss_score": 0.0086,
-    "epss_percentile": 0.6033,
+    "epss_percentile": 0.6035,
     "ransomware_known": false
   },
   {
     "id": "SIG-20261216-016",
-    "published_at": "2026-12-16",
-    "title": "The People Ukraine Sent to War",
-    "summary": "It’s hard to define Ukraine’s soldiers. There are professionals who would serve even without a war, but also a huge range of others.",
-    "source_name": "CEPA",
-    "source_tier": "Think Tank",
-    "source_url": "https://cepa.org/article/the-people-ukraine-sent-to-war/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Espionage/Proxies"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "Eastern Flank"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-017",
-    "published_at": "2026-12-16",
-    "title": "Russia and the Big Lie: Best Friends Forever",
-    "summary": "The century-old roots of Russian policy are poorly understood. Heavily reliant on Stalinist tactics, Kremlin policy is not open to negotiation.",
-    "source_name": "CEPA",
-    "source_tier": "Think Tank",
-    "source_url": "https://cepa.org/article/russia-and-the-big-lie-best-friends-forever/",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-018",
     "published_at": "2026-12-16",
     "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
     "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
@@ -1868,7 +1867,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261216-019",
+    "id": "SIG-20261216-017",
     "published_at": "2026-12-16",
     "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
     "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le...",
@@ -1896,7 +1895,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261216-020",
+    "id": "SIG-20261216-018",
     "published_at": "2026-12-16",
     "title": "Supporting the UK through the migration to post-quantum cryptography",
     "summary": "How the NCSC will help organisations renew focus on PQC migration.",
@@ -1914,36 +1913,6 @@
       "Western Europe"
     ],
     "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-021",
-    "published_at": "2026-12-16",
-    "title": "What Putin’s history lessons really tell us: interview with Bartłomiej Gajos",
-    "summary": "The Kremlin uses distorted history as strategic communication to justify territorial claims, prepare domestic audiences for conflict, and influence foreign policymakers. The narratives target both Russian society and...",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/what-putins-history-lessons-really-tell-us-interview-with-bartlomiej-gajos/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
     "regulations": [
       "NIS2"
     ],
@@ -2015,36 +1984,6 @@
   },
   {
     "id": "SIG-20261211-002",
-    "published_at": "2026-12-11",
-    "title": "Putin’s Direct Line: scripted questions, familiar false claims",
-    "summary": "From promises of victory to claims of Western aggression, Putin’s annual Q&A used familiar manipulation tactics to justify continuing the war.",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/putins-direct-line-scripted-questions-familiar-false-claims/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261211-003",
     "published_at": "2026-12-11",
     "title": "Rossella Marangio and Katarzyna Sidło's Analysis featured in Moroccan and Spanish media",
     "summary": "Rossella Marangio and Katarzyna Sidło's Analysis featured in Moroccan and Spanish media marianna.liana… Fri, 12/11/2026 - 16:01 Rossella Marangio and Katarzyna Sidło's interactive Analysis, 'Levers of influence...",
@@ -2274,36 +2213,6 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261208-002",
-    "published_at": "2026-12-08",
-    "title": "Gathering the lands: five centuries of Russian expansionist ideology",
-    "summary": "Throughout history, Russian rulers have used an arsenal of concepts to justify territorial expansion.",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/gathering-the-lands-five-centuries-of-russian-expansionist-ideology/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
     "id": "SIG-20261207-001",
     "published_at": "2026-12-07",
     "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
@@ -2335,37 +2244,6 @@
   },
   {
     "id": "SIG-20261207-002",
-    "published_at": "2026-12-07",
-    "title": "The Kremlin’s sporting hypocrisy",
-    "summary": "The European Commission’s proposal for a 22nd sanctions package suggests banning Russian teams and athletes from competing under the Russian flag at events hosted in the EU, restricting Russian sponsorship and...",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/the-kremlins-sporting-hypocrisy/",
-    "domain": "defense_reg",
-    "vectors": [
-      "Influence",
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "EU Sanctions"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261207-003",
     "published_at": "2026-12-07",
     "title": "Impact of AI on Post Quantum Cryptography",
     "summary": "ENISA advocates for strong and trustworthy encryption, as it is a cornerstone of cybersecurity. The Agency has been working together with the European Commission and EU Member States to align the Agreed Cryptographic...",
@@ -2564,36 +2442,6 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261120-001",
-    "published_at": "2026-11-20",
-    "title": "‘Russophobia’: a narrative for every occasion",
-    "summary": "The Kremlin uses accusations of \"Russophobia\" to dismiss evidence of Russian interference, cast defensive Western measures as aggression and portray nearby countries as irrationally hostile. The narrative is...",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/russophobia-a-narrative-for-every-occasion/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
     "id": "SIG-20261118-001",
     "published_at": "2026-11-18",
     "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
@@ -2675,37 +2523,6 @@
       "NIS2"
     ],
     "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261113-002",
-    "published_at": "2026-11-13",
-    "title": "Peace on Moscow’s terms: disinformation ahead of the Abu Dhabi talks",
-    "summary": "Ahead of US-mediated peace talks in Abu Dhabi, Russia used disinformation to cast Europe as an obstacle of peace and pressed for its exclusion from negotiations. The campaign aimed to weaken Ukraine’s position, split...",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/peace-on-moscows-terms-disinformation-ahead-of-the-abu-dhabi-talks/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Eastern Flank"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
     "cve_ids": [],
     "epss_score": null,
     "epss_percentile": null,
