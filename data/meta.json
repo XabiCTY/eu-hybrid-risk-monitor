@@ -1,9 +1,9 @@
 {
-  "last_ingest_utc": "2026-12-22T14:48:03Z",
-  "last_ingest_cet": "2026-12-22 15:48 CET",
-  "signals_total_30d": 83,
-  "nis2_exposure_alerts": 8,
-  "hybrid_kinetic_count": 22,
+  "last_ingest_utc": "2026-12-23T14:39:23Z",
+  "last_ingest_cet": "2026-12-23 15:39 CET",
+  "signals_total_30d": 84,
+  "nis2_exposure_alerts": 6,
+  "hybrid_kinetic_count": 27,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
@@ -17,10 +17,10 @@
       },
       {
         "name": "Defense",
-        "count_7d": 15,
-        "count_30d": 20,
-        "weekly_baseline_30d": 4.67,
-        "delta_pct": 221,
+        "count_7d": 14,
+        "count_30d": 19,
+        "weekly_baseline_30d": 4.43,
+        "delta_pct": 216,
         "status": "ELEVATED"
       },
       {
@@ -33,26 +33,26 @@
       },
       {
         "name": "Digital",
-        "count_7d": 49,
-        "count_30d": 60,
-        "weekly_baseline_30d": 14.0,
-        "delta_pct": 250,
+        "count_7d": 47,
+        "count_30d": 57,
+        "weekly_baseline_30d": 13.3,
+        "delta_pct": 253,
         "status": "ELEVATED"
       },
       {
         "name": "Space",
-        "count_7d": 0,
-        "count_30d": 0,
-        "weekly_baseline_30d": 0.0,
-        "delta_pct": 0,
-        "status": "QUIET"
+        "count_7d": 2,
+        "count_30d": 2,
+        "weekly_baseline_30d": 0.47,
+        "delta_pct": 326,
+        "status": "BASELINE"
       },
       {
         "name": "Public Admin",
-        "count_7d": 12,
-        "count_30d": 16,
-        "weekly_baseline_30d": 3.73,
-        "delta_pct": 222,
+        "count_7d": 13,
+        "count_30d": 19,
+        "weekly_baseline_30d": 4.43,
+        "delta_pct": 193,
         "status": "ELEVATED"
       }
     ],
@@ -60,9 +60,9 @@
       {
         "name": "EU-Wide",
         "count_7d": 28,
-        "count_30d": 42,
-        "weekly_baseline_30d": 9.8,
-        "delta_pct": 186,
+        "count_30d": 43,
+        "weekly_baseline_30d": 10.03,
+        "delta_pct": 179,
         "status": "ELEVATED"
       },
       {
@@ -83,11 +83,11 @@
       },
       {
         "name": "Western Europe",
-        "count_7d": 3,
-        "count_30d": 4,
-        "weekly_baseline_30d": 0.93,
-        "delta_pct": 223,
-        "status": "ELEVATED"
+        "count_7d": 2,
+        "count_30d": 3,
+        "weekly_baseline_30d": 0.7,
+        "delta_pct": 186,
+        "status": "BASELINE"
       },
       {
         "name": "Southern Europe & Med",
@@ -108,9 +108,9 @@
       {
         "name": "Transatlantic / Global",
         "count_7d": 32,
-        "count_30d": 34,
-        "weekly_baseline_30d": 7.93,
-        "delta_pct": 304,
+        "count_30d": 33,
+        "weekly_baseline_30d": 7.7,
+        "delta_pct": 316,
         "status": "ELEVATED"
       }
     ]
@@ -118,11 +118,11 @@
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 8
+      "count": 10
     },
     {
       "name": "China / PRC",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Iran / IRGC",
@@ -174,9 +174,9 @@
       "name": "EUvsDisinfo",
       "tier": "Official",
       "url": "https://euvsdisinfo.eu/feed/",
-      "status": "ERROR",
-      "items_ingested": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://euvsdisinfo.eu/feed/"
+      "status": "OK",
+      "items_ingested": 6,
+      "error": null
     },
     {
       "name": "EUISS",
@@ -215,7 +215,7 @@
       "tier": "Official",
       "url": "https://www.enisa.europa.eu/news",
       "status": "OK",
-      "items_ingested": 5,
+      "items_ingested": 1,
       "error": null
     },
     {
