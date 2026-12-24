@@ -1,9 +1,9 @@
 {
-  "last_ingest_utc": "2026-12-23T14:39:23Z",
-  "last_ingest_cet": "2026-12-23 15:39 CET",
-  "signals_total_30d": 84,
-  "nis2_exposure_alerts": 6,
-  "hybrid_kinetic_count": 27,
+  "last_ingest_utc": "2026-12-24T14:38:13Z",
+  "last_ingest_cet": "2026-12-24 15:38 CET",
+  "signals_total_30d": 88,
+  "nis2_exposure_alerts": 7,
+  "hybrid_kinetic_count": 28,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
@@ -17,10 +17,10 @@
       },
       {
         "name": "Defense",
-        "count_7d": 14,
-        "count_30d": 19,
-        "weekly_baseline_30d": 4.43,
-        "delta_pct": 216,
+        "count_7d": 13,
+        "count_30d": 18,
+        "weekly_baseline_30d": 4.2,
+        "delta_pct": 210,
         "status": "ELEVATED"
       },
       {
@@ -33,10 +33,10 @@
       },
       {
         "name": "Digital",
-        "count_7d": 47,
-        "count_30d": 57,
-        "weekly_baseline_30d": 13.3,
-        "delta_pct": 253,
+        "count_7d": 38,
+        "count_30d": 59,
+        "weekly_baseline_30d": 13.77,
+        "delta_pct": 176,
         "status": "ELEVATED"
       },
       {
@@ -50,19 +50,19 @@
       {
         "name": "Public Admin",
         "count_7d": 13,
-        "count_30d": 19,
-        "weekly_baseline_30d": 4.43,
-        "delta_pct": 193,
+        "count_30d": 21,
+        "weekly_baseline_30d": 4.9,
+        "delta_pct": 165,
         "status": "ELEVATED"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 28,
-        "count_30d": 43,
-        "weekly_baseline_30d": 10.03,
-        "delta_pct": 179,
+        "count_7d": 29,
+        "count_30d": 47,
+        "weekly_baseline_30d": 10.97,
+        "delta_pct": 164,
         "status": "ELEVATED"
       },
       {
@@ -83,10 +83,10 @@
       },
       {
         "name": "Western Europe",
-        "count_7d": 2,
+        "count_7d": 1,
         "count_30d": 3,
         "weekly_baseline_30d": 0.7,
-        "delta_pct": 186,
+        "delta_pct": 43,
         "status": "BASELINE"
       },
       {
@@ -107,10 +107,10 @@
       },
       {
         "name": "Transatlantic / Global",
-        "count_7d": 32,
-        "count_30d": 33,
-        "weekly_baseline_30d": 7.7,
-        "delta_pct": 316,
+        "count_7d": 23,
+        "count_30d": 34,
+        "weekly_baseline_30d": 7.93,
+        "delta_pct": 190,
         "status": "ELEVATED"
       }
     ]
@@ -118,7 +118,7 @@
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 10
+      "count": 11
     },
     {
       "name": "China / PRC",
@@ -215,7 +215,7 @@
       "tier": "Official",
       "url": "https://www.enisa.europa.eu/news",
       "status": "OK",
-      "items_ingested": 1,
+      "items_ingested": 5,
       "error": null
     },
     {
@@ -223,7 +223,7 @@
       "tier": "Official",
       "url": "https://www.eeas.europa.eu/eeas/press-material_en",
       "status": "OK",
-      "items_ingested": 8,
+      "items_ingested": 7,
       "error": null
     },
     {
