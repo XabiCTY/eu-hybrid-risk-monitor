@@ -1,6 +1,6 @@
 {
-  "last_ingest_utc": "2026-12-24T14:38:13Z",
-  "last_ingest_cet": "2026-12-24 15:38 CET",
+  "last_ingest_utc": "2026-12-25T14:30:19Z",
+  "last_ingest_cet": "2026-12-25 15:30 CET",
   "signals_total_30d": 88,
   "nis2_exposure_alerts": 7,
   "hybrid_kinetic_count": 28,
@@ -17,10 +17,10 @@
       },
       {
         "name": "Defense",
-        "count_7d": 13,
+        "count_7d": 12,
         "count_30d": 18,
         "weekly_baseline_30d": 4.2,
-        "delta_pct": 210,
+        "delta_pct": 186,
         "status": "ELEVATED"
       },
       {
@@ -33,10 +33,10 @@
       },
       {
         "name": "Digital",
-        "count_7d": 38,
+        "count_7d": 34,
         "count_30d": 59,
         "weekly_baseline_30d": 13.77,
-        "delta_pct": 176,
+        "delta_pct": 147,
         "status": "ELEVATED"
       },
       {
@@ -59,10 +59,10 @@
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 29,
+        "count_7d": 28,
         "count_30d": 47,
         "weekly_baseline_30d": 10.97,
-        "delta_pct": 164,
+        "delta_pct": 155,
         "status": "ELEVATED"
       },
       {
@@ -107,10 +107,10 @@
       },
       {
         "name": "Transatlantic / Global",
-        "count_7d": 23,
+        "count_7d": 20,
         "count_30d": 34,
         "weekly_baseline_30d": 7.93,
-        "delta_pct": 190,
+        "delta_pct": 152,
         "status": "ELEVATED"
       }
     ]
