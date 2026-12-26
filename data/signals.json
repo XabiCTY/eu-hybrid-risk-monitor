@@ -161,12 +161,12 @@
     "regulations": [
       "NIS2"
     ],
-    "exposure": "MODERATE",
+    "exposure": "HIGH",
     "cve_ids": [
       "CVE-2026-125615"
     ],
-    "epss_score": 0.2641,
-    "epss_percentile": 0.9811,
+    "epss_score": 0.8246,
+    "epss_percentile": 0.9968,
     "ransomware_known": false
   },
   {
@@ -195,8 +195,8 @@
     "cve_ids": [
       "CVE-2026-156441"
     ],
-    "epss_score": 0.0082,
-    "epss_percentile": 0.591,
+    "epss_score": 0.0162,
+    "epss_percentile": 0.776,
     "ransomware_known": false
   },
   {
@@ -225,8 +225,8 @@
     "cve_ids": [
       "CVE-2026-144980"
     ],
-    "epss_score": 0.0076,
-    "epss_percentile": 0.5719,
+    "epss_score": 0.013,
+    "epss_percentile": 0.7212,
     "ransomware_known": false
   },
   {
@@ -255,8 +255,8 @@
     "cve_ids": [
       "CVE-2026-156442"
     ],
-    "epss_score": 0.0046,
-    "epss_percentile": 0.4126,
+    "epss_score": 0.0114,
+    "epss_percentile": 0.6855,
     "ransomware_known": false
   },
   {
@@ -490,8 +490,8 @@
     "cve_ids": [
       "CVE-2026-138442"
     ],
-    "epss_score": 0.0284,
-    "epss_percentile": 0.8744,
+    "epss_score": 0.0313,
+    "epss_percentile": 0.8863,
     "ransomware_known": false
   },
   {
@@ -520,8 +520,8 @@
     "cve_ids": [
       "CVE-2026-145459"
     ],
-    "epss_score": 0.0057,
-    "epss_percentile": 0.4899,
+    "epss_score": 0.0184,
+    "epss_percentile": 0.8022,
     "ransomware_known": false
   },
   {
@@ -1052,7 +1052,7 @@
       "CVE-2026-146888"
     ],
     "epss_score": 0.0384,
-    "epss_percentile": 0.9072,
+    "epss_percentile": 0.9074,
     "ransomware_known": false
   },
   {
@@ -1082,7 +1082,7 @@
       "CVE-2026-152079"
     ],
     "epss_score": 0.0346,
-    "epss_percentile": 0.8971,
+    "epss_percentile": 0.8973,
     "ransomware_known": false
   },
   {
@@ -1112,7 +1112,7 @@
       "CVE-2026-146859"
     ],
     "epss_score": 0.0316,
-    "epss_percentile": 0.8873,
+    "epss_percentile": 0.8875,
     "ransomware_known": false
   },
   {
@@ -1142,7 +1142,7 @@
       "CVE-2026-155112"
     ],
     "epss_score": 0.0313,
-    "epss_percentile": 0.8861,
+    "epss_percentile": 0.8862,
     "ransomware_known": false
   },
   {
@@ -1172,7 +1172,7 @@
       "CVE-2026-146868"
     ],
     "epss_score": 0.0245,
-    "epss_percentile": 0.8532,
+    "epss_percentile": 0.8534,
     "ransomware_known": false
   },
   {
@@ -1202,7 +1202,7 @@
       "CVE-2026-155111"
     ],
     "epss_score": 0.0174,
-    "epss_percentile": 0.7905,
+    "epss_percentile": 0.7909,
     "ransomware_known": false
   },
   {
@@ -1232,7 +1232,7 @@
       "CVE-2026-146857"
     ],
     "epss_score": 0.0149,
-    "epss_percentile": 0.7557,
+    "epss_percentile": 0.756,
     "ransomware_known": false
   },
   {
@@ -1262,7 +1262,7 @@
       "CVE-2026-146879"
     ],
     "epss_score": 0.0138,
-    "epss_percentile": 0.7366,
+    "epss_percentile": 0.737,
     "ransomware_known": false
   },
   {
@@ -1292,7 +1292,7 @@
       "CVE-2026-152070"
     ],
     "epss_score": 0.01,
-    "epss_percentile": 0.6471,
+    "epss_percentile": 0.6473,
     "ransomware_known": false
   },
   {
@@ -1322,7 +1322,7 @@
       "CVE-2026-155117"
     ],
     "epss_score": 0.0057,
-    "epss_percentile": 0.4873,
+    "epss_percentile": 0.4867,
     "ransomware_known": false
   },
   {
@@ -1532,11 +1532,11 @@
   {
     "id": "SIG-20261217-001",
     "published_at": "2026-12-17",
-    "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The...",
+    "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
+    "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit...",
     "source_name": "CISA KEV",
     "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
     "domain": "cyber_kev",
     "vectors": [
       "Cyber/KEV"
@@ -1553,10 +1553,10 @@
     ],
     "exposure": "MODERATE",
     "cve_ids": [
-      "CVE-2026-133146"
+      "CVE-2026-154269"
     ],
-    "epss_score": 0.0287,
-    "epss_percentile": 0.8762,
+    "epss_score": 0.113,
+    "epss_percentile": 0.9621,
     "ransomware_known": false
   },
   {
@@ -1585,18 +1585,18 @@
     "cve_ids": [
       "CVE-2026-151754"
     ],
-    "epss_score": 0.0278,
-    "epss_percentile": 0.8721,
+    "epss_score": 0.0726,
+    "epss_percentile": 0.9466,
     "ransomware_known": false
   },
   {
     "id": "SIG-20261217-003",
     "published_at": "2026-12-17",
-    "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
-    "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit...",
+    "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The...",
     "source_name": "CISA KEV",
     "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
     "domain": "cyber_kev",
     "vectors": [
       "Cyber/KEV"
@@ -1613,10 +1613,10 @@
     ],
     "exposure": "MODERATE",
     "cve_ids": [
-      "CVE-2026-154269"
+      "CVE-2026-133146"
     ],
-    "epss_score": 0.0169,
-    "epss_percentile": 0.7839,
+    "epss_score": 0.0287,
+    "epss_percentile": 0.8764,
     "ransomware_known": false
   },
   {
@@ -1705,7 +1705,7 @@
       "CVE-2026-86934"
     ],
     "epss_score": 0.1049,
-    "epss_percentile": 0.96,
+    "epss_percentile": 0.9601,
     "ransomware_known": false
   },
   {
@@ -1735,7 +1735,7 @@
       "CVE-2022-26771"
     ],
     "epss_score": 0.028,
-    "epss_percentile": 0.8728,
+    "epss_percentile": 0.873,
     "ransomware_known": false
   },
   {
@@ -1765,7 +1765,7 @@
       "CVE-2022-32793"
     ],
     "epss_score": 0.0225,
-    "epss_percentile": 0.8391,
+    "epss_percentile": 0.8394,
     "ransomware_known": false
   },
   {
@@ -1795,7 +1795,7 @@
       "CVE-2024-3157"
     ],
     "epss_score": 0.0189,
-    "epss_percentile": 0.8081,
+    "epss_percentile": 0.8084,
     "ransomware_known": false
   },
   {
@@ -1825,7 +1825,7 @@
       "CVE-2026-58073"
     ],
     "epss_score": 0.0163,
-    "epss_percentile": 0.7765,
+    "epss_percentile": 0.7768,
     "ransomware_known": false
   },
   {
@@ -1855,7 +1855,7 @@
       "CVE-2026-58072"
     ],
     "epss_score": 0.0144,
-    "epss_percentile": 0.7481,
+    "epss_percentile": 0.7485,
     "ransomware_known": false
   },
   {
@@ -1884,8 +1884,8 @@
     "cve_ids": [
       "CVE-2026-120017"
     ],
-    "epss_score": 0.013,
-    "epss_percentile": 0.7218,
+    "epss_score": 0.0129,
+    "epss_percentile": 0.7187,
     "ransomware_known": false
   },
   {
@@ -2353,7 +2353,7 @@
       "CVE-2026-145693"
     ],
     "epss_score": 0.3028,
-    "epss_percentile": 0.9831,
+    "epss_percentile": 0.9832,
     "ransomware_known": false
   },
   {

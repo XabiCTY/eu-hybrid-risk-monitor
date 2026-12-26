@@ -1,8 +1,8 @@
 {
-  "last_ingest_utc": "2026-12-25T14:30:19Z",
-  "last_ingest_cet": "2026-12-25 15:30 CET",
+  "last_ingest_utc": "2026-12-26T13:57:17Z",
+  "last_ingest_cet": "2026-12-26 14:57 CET",
   "signals_total_30d": 88,
-  "nis2_exposure_alerts": 7,
+  "nis2_exposure_alerts": 8,
   "hybrid_kinetic_count": 28,
   "briefs_count": 0,
   "tempo": {
@@ -17,26 +17,26 @@
       },
       {
         "name": "Defense",
-        "count_7d": 12,
+        "count_7d": 9,
         "count_30d": 18,
         "weekly_baseline_30d": 4.2,
-        "delta_pct": 186,
+        "delta_pct": 114,
         "status": "ELEVATED"
       },
       {
         "name": "Transport",
-        "count_7d": 2,
+        "count_7d": 1,
         "count_30d": 2,
         "weekly_baseline_30d": 0.47,
-        "delta_pct": 326,
+        "delta_pct": 113,
         "status": "BASELINE"
       },
       {
         "name": "Digital",
-        "count_7d": 34,
+        "count_7d": 21,
         "count_30d": 59,
         "weekly_baseline_30d": 13.77,
-        "delta_pct": 147,
+        "delta_pct": 53,
         "status": "ELEVATED"
       },
       {
@@ -49,20 +49,20 @@
       },
       {
         "name": "Public Admin",
-        "count_7d": 13,
+        "count_7d": 11,
         "count_30d": 21,
         "weekly_baseline_30d": 4.9,
-        "delta_pct": 165,
+        "delta_pct": 124,
         "status": "ELEVATED"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 28,
+        "count_7d": 21,
         "count_30d": 47,
         "weekly_baseline_30d": 10.97,
-        "delta_pct": 155,
+        "delta_pct": 91,
         "status": "ELEVATED"
       },
       {
@@ -75,10 +75,10 @@
       },
       {
         "name": "Eastern Flank",
-        "count_7d": 8,
+        "count_7d": 6,
         "count_30d": 8,
         "weekly_baseline_30d": 1.87,
-        "delta_pct": 328,
+        "delta_pct": 221,
         "status": "ELEVATED"
       },
       {
@@ -99,19 +99,19 @@
       },
       {
         "name": "Subsea & Maritime",
-        "count_7d": 1,
+        "count_7d": 0,
         "count_30d": 1,
         "weekly_baseline_30d": 0.23,
-        "delta_pct": 335,
-        "status": "BASELINE"
+        "delta_pct": -100,
+        "status": "QUIET"
       },
       {
         "name": "Transatlantic / Global",
-        "count_7d": 20,
+        "count_7d": 10,
         "count_30d": 34,
         "weekly_baseline_30d": 7.93,
-        "delta_pct": 152,
-        "status": "ELEVATED"
+        "delta_pct": 26,
+        "status": "BASELINE"
       }
     ]
   },
