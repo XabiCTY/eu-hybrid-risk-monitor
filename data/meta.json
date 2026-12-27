@@ -1,9 +1,9 @@
 {
-  "last_ingest_utc": "2026-12-26T13:57:17Z",
-  "last_ingest_cet": "2026-12-26 14:57 CET",
-  "signals_total_30d": 88,
+  "last_ingest_utc": "2026-12-27T14:13:36Z",
+  "last_ingest_cet": "2026-12-27 15:13 CET",
+  "signals_total_30d": 81,
   "nis2_exposure_alerts": 8,
-  "hybrid_kinetic_count": 28,
+  "hybrid_kinetic_count": 22,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
@@ -18,25 +18,25 @@
       {
         "name": "Defense",
         "count_7d": 9,
-        "count_30d": 18,
-        "weekly_baseline_30d": 4.2,
-        "delta_pct": 114,
+        "count_30d": 17,
+        "weekly_baseline_30d": 3.97,
+        "delta_pct": 127,
         "status": "ELEVATED"
       },
       {
         "name": "Transport",
-        "count_7d": 1,
+        "count_7d": 0,
         "count_30d": 2,
         "weekly_baseline_30d": 0.47,
-        "delta_pct": 113,
-        "status": "BASELINE"
+        "delta_pct": -100,
+        "status": "QUIET"
       },
       {
         "name": "Digital",
-        "count_7d": 21,
+        "count_7d": 20,
         "count_30d": 59,
         "weekly_baseline_30d": 13.77,
-        "delta_pct": 53,
+        "delta_pct": 45,
         "status": "ELEVATED"
       },
       {
@@ -49,20 +49,20 @@
       },
       {
         "name": "Public Admin",
-        "count_7d": 11,
-        "count_30d": 21,
-        "weekly_baseline_30d": 4.9,
-        "delta_pct": 124,
+        "count_7d": 10,
+        "count_30d": 14,
+        "weekly_baseline_30d": 3.27,
+        "delta_pct": 206,
         "status": "ELEVATED"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 21,
-        "count_30d": 47,
-        "weekly_baseline_30d": 10.97,
-        "delta_pct": 91,
+        "count_7d": 18,
+        "count_30d": 40,
+        "weekly_baseline_30d": 9.33,
+        "delta_pct": 93,
         "status": "ELEVATED"
       },
       {
@@ -76,9 +76,9 @@
       {
         "name": "Eastern Flank",
         "count_7d": 6,
-        "count_30d": 8,
-        "weekly_baseline_30d": 1.87,
-        "delta_pct": 221,
+        "count_30d": 7,
+        "weekly_baseline_30d": 1.63,
+        "delta_pct": 268,
         "status": "ELEVATED"
       },
       {
@@ -118,7 +118,7 @@
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 11
+      "count": 5
     },
     {
       "name": "China / PRC",
@@ -174,9 +174,9 @@
       "name": "EUvsDisinfo",
       "tier": "Official",
       "url": "https://euvsdisinfo.eu/feed/",
-      "status": "OK",
-      "items_ingested": 6,
-      "error": null
+      "status": "ERROR",
+      "items_ingested": 0,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://euvsdisinfo.eu/feed/"
     },
     {
       "name": "EUISS",
@@ -223,7 +223,7 @@
       "tier": "Official",
       "url": "https://www.eeas.europa.eu/eeas/press-material_en",
       "status": "OK",
-      "items_ingested": 7,
+      "items_ingested": 6,
       "error": null
     },
     {
