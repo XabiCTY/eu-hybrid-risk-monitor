@@ -1,12 +1,12 @@
 [
   {
-    "id": "SIG-20261228-001",
-    "published_at": "2026-12-28",
-    "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
-    "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-    "source_name": "CERT-FR / ANSSI",
+    "id": "SIG-20261229-001",
+    "published_at": "2026-12-29",
+    "title": "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
+    "summary": "Halo Service Solutions heeft 2 kwetsbaarheden verholpen in HaloPSA, software die IT-dienstverleners gebruiken voor onder meer ticketafhandeling, facturatie en klantbeheer. Beide kwetsbaarheden kunnen zonder...",
+    "source_name": "NCSC-NL",
     "source_tier": "Official",
-    "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602",
     "domain": "cyber_kev",
     "vectors": [
       "Cyber/KEV"
@@ -28,7 +28,125 @@
     "ransomware_known": false
   },
   {
+    "id": "SIG-20261229-002",
+    "published_at": "2026-12-29",
+    "title": "NCSC-2026-0601 [1.00] [M/H] Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+    "summary": "PaperCut heeft 7 kwetsbaarheden verholpen in PaperCut NG en PaperCut MF. Volgens PaperCut kunnen 3 daarvan zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich in...",
+    "source_name": "NCSC-NL",
+    "source_tier": "Official",
+    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261228-001",
+    "published_at": "2026-12-28",
+    "title": "CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability",
+    "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-139968"
+    ],
+    "epss_score": 0.0881,
+    "epss_percentile": 0.9546,
+    "ransomware_known": false
+  },
+  {
     "id": "SIG-20261228-002",
+    "published_at": "2026-12-28",
+    "title": "CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-152654"
+    ],
+    "epss_score": 0.0267,
+    "epss_percentile": 0.8664,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261228-003",
+    "published_at": "2026-12-28",
+    "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-155261"
+    ],
+    "epss_score": 0.014,
+    "epss_percentile": 0.7406,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261228-004",
     "published_at": "2026-12-28",
     "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
     "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
@@ -56,13 +174,41 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261228-003",
+    "id": "SIG-20261228-005",
     "published_at": "2026-12-28",
     "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
     "source_name": "CERT-FR / ANSSI",
     "source_tier": "Official",
     "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261228-006",
+    "published_at": "2026-12-28",
+    "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+    "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+    "source_name": "CERT-FR / ANSSI",
+    "source_tier": "Official",
+    "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
     "domain": "cyber_kev",
     "vectors": [
       "Cyber/KEV"
@@ -280,7 +426,7 @@
       "CVE-2026-156441"
     ],
     "epss_score": 0.0303,
-    "epss_percentile": 0.8828,
+    "epss_percentile": 0.8829,
     "ransomware_known": false
   },
   {
@@ -310,7 +456,7 @@
       "CVE-2026-156442"
     ],
     "epss_score": 0.0217,
-    "epss_percentile": 0.834,
+    "epss_percentile": 0.8341,
     "ransomware_known": false
   },
   {
@@ -340,7 +486,7 @@
       "CVE-2026-144980"
     ],
     "epss_score": 0.013,
-    "epss_percentile": 0.721,
+    "epss_percentile": 0.7213,
     "ransomware_known": false
   },
   {
@@ -575,7 +721,7 @@
       "CVE-2026-138442"
     ],
     "epss_score": 0.0333,
-    "epss_percentile": 0.8931,
+    "epss_percentile": 0.8932,
     "ransomware_known": false
   },
   {
@@ -605,7 +751,7 @@
       "CVE-2026-145459"
     ],
     "epss_score": 0.0184,
-    "epss_percentile": 0.8022,
+    "epss_percentile": 0.8024,
     "ransomware_known": false
   },
   {
@@ -968,62 +1114,6 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261219-001",
-    "published_at": "2026-12-19",
-    "title": "Ecuador, through Carga Segura, strengthens the security of its exports with logistics protocols from farm to Europe",
-    "summary": "The banana and cocoa supply chains now have security protocols developed and validated with public and private foreign trade stakeholders and backed by European cooperation. The initiative is moving towards...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/ecuador/ecuador-through-carga-segura-strengthens-security-its-exports-logistics-protocols-farm-europe_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Transport"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "CER"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261219-002",
-    "published_at": "2026-12-19",
-    "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
-    "summary": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien...",
-    "source_name": "NCSC-NL",
-    "source_tier": "Official",
-    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
     "id": "SIG-20261218-001",
     "published_at": "2026-12-18",
     "title": "Joint statement on the increased level of cyber threat activities across the Union",
@@ -1080,7 +1170,7 @@
       "CVE-2026-146859"
     ],
     "epss_score": 0.0556,
-    "epss_percentile": 0.9328,
+    "epss_percentile": 0.9329,
     "ransomware_known": false
   },
   {
@@ -1110,7 +1200,7 @@
       "CVE-2026-146888"
     ],
     "epss_score": 0.0384,
-    "epss_percentile": 0.9073,
+    "epss_percentile": 0.9074,
     "ransomware_known": false
   },
   {
@@ -1140,7 +1230,7 @@
       "CVE-2026-152079"
     ],
     "epss_score": 0.0317,
-    "epss_percentile": 0.8878,
+    "epss_percentile": 0.8879,
     "ransomware_known": false
   },
   {
@@ -1170,7 +1260,7 @@
       "CVE-2026-155112"
     ],
     "epss_score": 0.0313,
-    "epss_percentile": 0.8862,
+    "epss_percentile": 0.8863,
     "ransomware_known": false
   },
   {
@@ -1200,7 +1290,7 @@
       "CVE-2026-146868"
     ],
     "epss_score": 0.0245,
-    "epss_percentile": 0.8534,
+    "epss_percentile": 0.8536,
     "ransomware_known": false
   },
   {
@@ -1230,7 +1320,7 @@
       "CVE-2026-155111"
     ],
     "epss_score": 0.0174,
-    "epss_percentile": 0.7909,
+    "epss_percentile": 0.7911,
     "ransomware_known": false
   },
   {
@@ -1260,7 +1350,7 @@
       "CVE-2026-146857"
     ],
     "epss_score": 0.0163,
-    "epss_percentile": 0.7776,
+    "epss_percentile": 0.7778,
     "ransomware_known": false
   },
   {
@@ -1290,7 +1380,7 @@
       "CVE-2026-146879"
     ],
     "epss_score": 0.0138,
-    "epss_percentile": 0.7369,
+    "epss_percentile": 0.7371,
     "ransomware_known": false
   },
   {
@@ -1320,7 +1410,7 @@
       "CVE-2026-152070"
     ],
     "epss_score": 0.0092,
-    "epss_percentile": 0.6206,
+    "epss_percentile": 0.6208,
     "ransomware_known": false
   },
   {
@@ -1442,34 +1532,6 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-015",
-    "published_at": "2026-12-18",
-    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
-    "summary": "Red Hat heeft een kwetsbaarheid verholpen in Keycloak. De kwetsbaarheid bevindt zich in de afhandeling van de identity provider broker login flow, waarbij Keycloak niet bijhoudt welke gebruiker de flow heeft...",
-    "source_name": "NCSC-NL",
-    "source_tier": "Official",
-    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
     "id": "SIG-20261217-001",
     "published_at": "2026-12-17",
     "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
@@ -1496,7 +1558,7 @@
       "CVE-2026-154269"
     ],
     "epss_score": 0.2396,
-    "epss_percentile": 0.9795,
+    "epss_percentile": 0.9796,
     "ransomware_known": false
   },
   {
@@ -1526,7 +1588,7 @@
       "CVE-2026-151754"
     ],
     "epss_score": 0.0726,
-    "epss_percentile": 0.9466,
+    "epss_percentile": 0.9467,
     "ransomware_known": false
   },
   {
@@ -1556,7 +1618,7 @@
       "CVE-2026-133146"
     ],
     "epss_score": 0.0287,
-    "epss_percentile": 0.8763,
+    "epss_percentile": 0.8764,
     "ransomware_known": false
   },
   {
@@ -1675,7 +1737,7 @@
       "CVE-2022-26771"
     ],
     "epss_score": 0.028,
-    "epss_percentile": 0.8729,
+    "epss_percentile": 0.873,
     "ransomware_known": false
   },
   {
@@ -1705,7 +1767,7 @@
       "CVE-2022-32793"
     ],
     "epss_score": 0.0225,
-    "epss_percentile": 0.8394,
+    "epss_percentile": 0.8395,
     "ransomware_known": false
   },
   {
@@ -1735,71 +1797,11 @@
       "CVE-2024-3157"
     ],
     "epss_score": 0.0189,
-    "epss_percentile": 0.8083,
+    "epss_percentile": 0.8085,
     "ransomware_known": false
   },
   {
     "id": "SIG-20261216-006",
-    "published_at": "2026-12-16",
-    "title": "CVE-2026-58073: Veeam Service Provider Console — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-58073"
-    ],
-    "epss_score": 0.0163,
-    "epss_percentile": 0.7768,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-007",
-    "published_at": "2026-12-16",
-    "title": "CVE-2026-58072: Veeam Service Provider Console — Veeam Service Provider Console Path Traversal Vulnerability",
-    "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-58072"
-    ],
-    "epss_score": 0.0144,
-    "epss_percentile": 0.7484,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-008",
     "published_at": "2026-12-16",
     "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature...",
     "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication...",
@@ -1825,41 +1827,11 @@
       "CVE-2026-120017"
     ],
     "epss_score": 0.0129,
-    "epss_percentile": 0.7185,
+    "epss_percentile": 0.7187,
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261216-009",
-    "published_at": "2026-12-16",
-    "title": "CVE-2026-41225: F5 BIG-IP — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-    "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-41225"
-    ],
-    "epss_score": 0.0086,
-    "epss_percentile": 0.6036,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-010",
+    "id": "SIG-20261216-007",
     "published_at": "2026-12-16",
     "title": "Supporting the UK through the migration to post-quantum cryptography",
     "summary": "How the NCSC will help organisations renew focus on PQC migration.",
@@ -1887,7 +1859,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261216-011",
+    "id": "SIG-20261216-008",
     "published_at": "2026-12-16",
     "title": "What Putin’s history lessons really tell us: interview with Bartłomiej Gajos",
     "summary": "The Kremlin uses distorted history as strategic communication to justify territorial claims, prepare domestic audiences for conflict, and influence foreign policymakers. The narratives target both Russian society and...",
@@ -2473,34 +2445,6 @@
   {
     "id": "SIG-20261202-001",
     "published_at": "2026-12-02",
-    "title": "Outsourced IT? Make Cyber Essentials easier",
-    "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-    "source_name": "NCSC-UK",
-    "source_tier": "Official",
-    "source_url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-002",
-    "published_at": "2026-12-02",
     "title": "NCSC advises urgent action on migration to post-quantum cryptography",
     "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
     "source_name": "NCSC-UK",
@@ -2515,6 +2459,34 @@
     ],
     "theaters": [
       "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261202-002",
+    "published_at": "2026-12-02",
+    "title": "Outsourced IT? Make Cyber Essentials easier",
+    "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+    "source_name": "NCSC-UK",
+    "source_tier": "Official",
+    "source_url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
     ],
     "actors": [],
     "regulations": [
@@ -2778,35 +2750,6 @@
     "regulations": [
       "NIS2",
       "CER"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261029-001",
-    "published_at": "2026-10-29",
-    "title": "EU Satellite Imagery Delayed Over Gaza and Parts of West Bank by 24-hours",
-    "summary": "Imagery captured by the European Union Space Program’s freely available Sentinel-2 and Sentinel-1 satellites appears to be delayed over Gaza and parts of the West Bank, a Bellingcat analysis has found. […]",
-    "source_name": "Bellingcat",
-    "source_tier": "OSINT",
-    "source_url": "https://www.bellingcat.com/news/2026/10/29/eu-satellite-imagery-delayed-over-gaza-and-parts-of-west-bank-by-24-hours/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Espionage/Proxies"
-    ],
-    "sectors": [
-      "Space"
-    ],
-    "theaters": [
-      "EU-Wide",
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
     ],
     "exposure": "MODERATE",
     "cve_ids": [],
