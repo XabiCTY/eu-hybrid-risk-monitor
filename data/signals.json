@@ -2,6 +2,307 @@
   {
     "id": "SIG-20261230-001",
     "published_at": "2026-12-30",
+    "title": "CVE-2026-160619: PaperCut MF — PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-160619"
+    ],
+    "epss_score": 0.0389,
+    "epss_percentile": 0.9088,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-002",
+    "published_at": "2026-12-30",
+    "title": "CVE-2026-149566: Broadcom VMware vCenter — Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-149566"
+    ],
+    "epss_score": 0.0221,
+    "epss_percentile": 0.8369,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-003",
+    "published_at": "2026-12-30",
+    "title": "CVE-2026-94182: PaperCut PaperCut NG/MF — PaperCut NG/MF Weak Authentication Vulnerability",
+    "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-94182"
+    ],
+    "epss_score": 0.0169,
+    "epss_percentile": 0.7859,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-004",
+    "published_at": "2026-12-30",
+    "title": "CVE-2026-13403: Trellix Trellix HX Console — Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-13403"
+    ],
+    "epss_score": 0.0167,
+    "epss_percentile": 0.7829,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-005",
+    "published_at": "2026-12-30",
+    "title": "CVE-2026-107105: Trellix Trellix HX Console — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-107105"
+    ],
+    "epss_score": 0.014,
+    "epss_percentile": 0.7418,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-006",
+    "published_at": "2026-12-30",
+    "title": "CVE-2026-107101: Trellix Trellix HX Console — Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication...",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV",
+      "Sabotage"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2",
+      "CER"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-107101"
+    ],
+    "epss_score": 0.0135,
+    "epss_percentile": 0.7316,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-007",
+    "published_at": "2026-12-30",
+    "title": "CVE-2026-160618: PaperCut NG/MF — PaperCut MF External Control of File Name or Path Vulnerability",
+    "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-160618"
+    ],
+    "epss_score": 0.0102,
+    "epss_percentile": 0.6545,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-008",
+    "published_at": "2026-12-30",
+    "title": "CVE-2026-160616: PaperCut PaperCut NG/MF — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+    "source_name": "CISA KEV",
+    "source_tier": "Official",
+    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [
+      "CVE-2026-160616"
+    ],
+    "epss_score": 0.0098,
+    "epss_percentile": 0.6426,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-009",
+    "published_at": "2026-12-30",
+    "title": "Ukraine launches European-standard digital wallet with EU support",
+    "summary": "The EUDI Wallet, a digital wallet containing documents that meet European standards, has been launched in the Diia app. Its implementation lays the groundwork for Ukraine’s integration into the EU’s common digital...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/ukraine-launches-european-standard-digital-wallet-eu-support_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide",
+      "Eastern Flank"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-010",
+    "published_at": "2026-12-30",
+    "title": "Kosovo’s European future: investing in people, creating opportunities",
+    "summary": "By Dirk Schuebel, EU Special Representative/EU Ambassador in Kosovo When I arrived in Kosovo in early September, I pledged to support Kosovo’s European future. More than 100 days into my mandate as EU Ambassador, the...",
+    "source_name": "EEAS",
+    "source_tier": "Official",
+    "source_url": "https://www.eeas.europa.eu/delegations/kosovo/kosovos-european-future-investing-people-creating-opportunities_en",
+    "domain": "defense_reg",
+    "vectors": [
+      "Reg/Sanc"
+    ],
+    "sectors": [
+      "Defense",
+      "Public Admin"
+    ],
+    "theaters": [
+      "EU-Wide",
+      "Southern Europe & Med"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "MODERATE",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-011",
+    "published_at": "2026-12-30",
     "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
     "source_name": "CERT-FR / ANSSI",
@@ -28,7 +329,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261230-002",
+    "id": "SIG-20261230-012",
     "published_at": "2026-12-30",
     "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
     "summary": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
@@ -56,7 +357,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261230-003",
+    "id": "SIG-20261230-013",
     "published_at": "2026-12-30",
     "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
     "summary": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
@@ -72,6 +373,62 @@
     ],
     "theaters": [
       "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-014",
+    "published_at": "2026-12-30",
+    "title": "NCSC-2026-0603 [1.00] [M/H] Kwetsbaarheden verholpen in UniFi OS van Ubiquiti",
+    "summary": "Ubiquiti heeft kwetsbaarheden verholpen in UniFi OS. Ubiquiti heeft tien kwetsbaarheden verholpen in UniFi OS, dat wordt gebruikt in verschillende UniFi-producten, waaronder Cloud Keys, Network Video Recorders, Dream...",
+    "source_name": "NCSC-NL",
+    "source_tier": "Official",
+    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0603",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "EU-Wide"
+    ],
+    "actors": [],
+    "regulations": [
+      "NIS2"
+    ],
+    "exposure": "LOW",
+    "cve_ids": [],
+    "epss_score": null,
+    "epss_percentile": null,
+    "ransomware_known": false
+  },
+  {
+    "id": "SIG-20261230-015",
+    "published_at": "2026-12-30",
+    "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+    "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+    "source_name": "NCSC-UK",
+    "source_tier": "Official",
+    "source_url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+    "domain": "cyber_kev",
+    "vectors": [
+      "Cyber/KEV"
+    ],
+    "sectors": [
+      "Digital"
+    ],
+    "theaters": [
+      "Transatlantic / Global"
     ],
     "actors": [],
     "regulations": [
@@ -140,7 +497,7 @@
       "CVE-2026-161211"
     ],
     "epss_score": 0.0626,
-    "epss_percentile": 0.9396,
+    "epss_percentile": 0.9397,
     "ransomware_known": false
   },
   {
@@ -170,7 +527,7 @@
       "CVE-2026-52728"
     ],
     "epss_score": 0.0211,
-    "epss_percentile": 0.8295,
+    "epss_percentile": 0.8296,
     "ransomware_known": false
   },
   {
@@ -315,8 +672,8 @@
     "cve_ids": [
       "CVE-2026-152654"
     ],
-    "epss_score": 0.027,
-    "epss_percentile": 0.8685,
+    "epss_score": 0.0739,
+    "epss_percentile": 0.9477,
     "ransomware_known": false
   },
   {
@@ -346,7 +703,7 @@
       "CVE-2026-155261"
     ],
     "epss_score": 0.016,
-    "epss_percentile": 0.7734,
+    "epss_percentile": 0.7735,
     "ransomware_known": false
   },
   {
@@ -630,7 +987,7 @@
       "CVE-2026-156441"
     ],
     "epss_score": 0.0303,
-    "epss_percentile": 0.8831,
+    "epss_percentile": 0.8832,
     "ransomware_known": false
   },
   {
@@ -660,7 +1017,7 @@
       "CVE-2026-156442"
     ],
     "epss_score": 0.0217,
-    "epss_percentile": 0.8344,
+    "epss_percentile": 0.8345,
     "ransomware_known": false
   },
   {
@@ -690,7 +1047,7 @@
       "CVE-2026-144980"
     ],
     "epss_score": 0.013,
-    "epss_percentile": 0.7217,
+    "epss_percentile": 0.7218,
     "ransomware_known": false
   },
   {
@@ -813,64 +1170,6 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261223-009",
-    "published_at": "2026-12-23",
-    "title": "NCSC-2026-0595 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager en Adobe Experience Manager Forms",
-    "summary": "Adobe heeft meerdere kwetsbaarheden verholpen in Adobe Experience Manager en Adobe Experience Manager Forms. Adobe heeft beveiligingsupdates uitgebracht voor Adobe Experience Manager (AEM) en Adobe Experience Manager...",
-    "source_name": "NCSC-NL",
-    "source_tier": "Official",
-    "source_url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0595",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261223-010",
-    "published_at": "2026-12-23",
-    "title": "Russia says what? Top 10 pro-Kremlin disinformation narratives in the EUvsDisinfo database",
-    "summary": "EUvsDisinfo presents the ten most common narratives among the nearly 20,000 disinformation cases in its database – more than a decade’s worth of pro-Kremlin information manipulation.",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/russia-says-what-top-10-pro-kremlin-disinformation-narratives-in-the-euvsdisinfo-database/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
     "id": "SIG-20261222-001",
     "published_at": "2026-12-22",
     "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
@@ -897,7 +1196,7 @@
       "CVE-2026-138442"
     ],
     "epss_score": 0.0333,
-    "epss_percentile": 0.8934,
+    "epss_percentile": 0.8935,
     "ransomware_known": false
   },
   {
@@ -927,7 +1226,7 @@
       "CVE-2026-145459"
     ],
     "epss_score": 0.0184,
-    "epss_percentile": 0.8026,
+    "epss_percentile": 0.8027,
     "ransomware_known": false
   },
   {
@@ -1113,70 +1412,6 @@
   {
     "id": "SIG-20261221-002",
     "published_at": "2026-12-21",
-    "title": "Support to Ukrainian farmers in the face of Russian attacks: The European Union through Lithuanian International Partnerships Center | CPVA delivers...",
-    "summary": "Backed by EUR 1.5 million rapid response funding from the European Union, the Lithuanian International Partnerships Center | CPVA has launched the delivery of 2,872 specialized grain storage sleeves to Ukrainian...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/ukraine/support-ukrainian-farmers-face-russian-attacks-european-union-through-lithuanian-international_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "Baltics & Nordics",
-      "Eastern Flank"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261221-003",
-    "published_at": "2026-12-21",
-    "title": "EU Statement on the Russian Federation’s ongoing aggression against Ukraine, OSCE Permanent Council No. 1591 - Vienna, 17 December 2026",
-    "summary": "EU Statement on the Russian Federation’s ongoing aggression against Ukraine The European Union condemns in the strongest possible terms Russia’s continuing war of aggression against Ukraine and its further escalation...",
-    "source_name": "EEAS",
-    "source_tier": "Official",
-    "source_url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-statement-russian-federations-ongoing-aggression-against-ukraine-osce-permanent-council-no-1591_en",
-    "domain": "defense_reg",
-    "vectors": [
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Defense",
-      "Public Admin"
-    ],
-    "theaters": [
-      "Eastern Flank",
-      "Western Europe"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261221-004",
-    "published_at": "2026-12-21",
     "title": "2026-029: Critical Vulnerability in Keycloak",
     "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability...",
     "source_name": "CERT-EU",
@@ -1203,7 +1438,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261221-005",
+    "id": "SIG-20261221-003",
     "published_at": "2026-12-21",
     "title": "Prague-branded website repackages pro-Russian narratives from Moldova for English-speaking audiences",
     "summary": "An English-language website that portrays itself as a Prague-based independent news platform shows direct technical, operational, and analytical ties to GovoritMD, acting as a European-style outlet amplifying a media...",
@@ -1290,7 +1525,7 @@
       "CVE-2026-146859"
     ],
     "epss_score": 0.0556,
-    "epss_percentile": 0.933,
+    "epss_percentile": 0.9331,
     "ransomware_known": false
   },
   {
@@ -1350,41 +1585,11 @@
       "CVE-2026-152079"
     ],
     "epss_score": 0.0317,
-    "epss_percentile": 0.8881,
+    "epss_percentile": 0.8882,
     "ransomware_known": false
   },
   {
     "id": "SIG-20261218-005",
-    "published_at": "2026-12-18",
-    "title": "CVE-2026-155112: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
-    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-155112"
-    ],
-    "epss_score": 0.0313,
-    "epss_percentile": 0.8865,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261218-006",
     "published_at": "2026-12-18",
     "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
     "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an...",
@@ -1410,41 +1615,11 @@
       "CVE-2026-146868"
     ],
     "epss_score": 0.0245,
-    "epss_percentile": 0.8538,
+    "epss_percentile": 0.8539,
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-007",
-    "published_at": "2026-12-18",
-    "title": "CVE-2026-155111: Mitel MiCollab — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-    "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-155111"
-    ],
-    "epss_score": 0.0174,
-    "epss_percentile": 0.7914,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261218-008",
+    "id": "SIG-20261218-006",
     "published_at": "2026-12-18",
     "title": "CVE-2026-146857: Mitel MiCollab — Mitel MiCollab SQL Injection Vulnerability",
     "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL...",
@@ -1470,11 +1645,11 @@
       "CVE-2026-146857"
     ],
     "epss_score": 0.0163,
-    "epss_percentile": 0.7782,
+    "epss_percentile": 0.7783,
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-009",
+    "id": "SIG-20261218-007",
     "published_at": "2026-12-18",
     "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
     "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to...",
@@ -1500,11 +1675,11 @@
       "CVE-2026-146879"
     ],
     "epss_score": 0.0138,
-    "epss_percentile": 0.7375,
+    "epss_percentile": 0.7377,
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-010",
+    "id": "SIG-20261218-008",
     "published_at": "2026-12-18",
     "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
     "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
@@ -1530,72 +1705,11 @@
       "CVE-2026-152070"
     ],
     "epss_score": 0.0092,
-    "epss_percentile": 0.6213,
+    "epss_percentile": 0.6214,
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-011",
-    "published_at": "2026-12-18",
-    "title": "CVE-2026-155117: Mitel MiCollab — Mitel MiCollab Untrusted Search Path Vulnerability",
-    "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-155117"
-    ],
-    "epss_score": 0.0057,
-    "epss_percentile": 0.4845,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261218-012",
-    "published_at": "2026-12-18",
-    "title": "EU sanctions against Kremlin’s FIMI",
-    "summary": "The EU has sanctioned Sergey Kiriyenko and other Russian figures and groups over foreign information manipulation and hybrid operations, including the Doppelgänger disinformation campaign.",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/eu-sanctions-against-kremlins-fimi/",
-    "domain": "defense_reg",
-    "vectors": [
-      "Influence",
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "EU Sanctions"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261218-013",
+    "id": "SIG-20261218-009",
     "published_at": "2026-12-18",
     "title": "Luigi Scazzieri's Commentary cited in Ukrainian media outlet",
     "summary": "Luigi Scazzieri's Commentary cited in Ukrainian media outlet marianna.liana… Fri, 12/18/2026 - 16:12 Luigi Scazzieri's Commentary, 'Joining forces: Can European Defence Projects of Common Interest (EDPCIs) deliver?'...",
@@ -1624,7 +1738,7 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261218-014",
+    "id": "SIG-20261218-010",
     "published_at": "2026-12-18",
     "title": "Tim Rühlig's Commentary cited in El Mundo",
     "summary": "Tim Rühlig's Commentary cited in El Mundo marianna.liana… Fri, 12/18/2026 - 16:08 Tim Rühlig's Commentary, 'The weak point: Why pharmaceutical security belongs at the heart of European defence' , was cited by El...",
@@ -1653,96 +1767,6 @@
   },
   {
     "id": "SIG-20261217-001",
-    "published_at": "2026-12-17",
-    "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
-    "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-154269"
-    ],
-    "epss_score": 0.2396,
-    "epss_percentile": 0.9796,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261217-002",
-    "published_at": "2026-12-17",
-    "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
-    "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands....",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-151754"
-    ],
-    "epss_score": 0.0726,
-    "epss_percentile": 0.9468,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261217-003",
-    "published_at": "2026-12-17",
-    "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2026-133146"
-    ],
-    "epss_score": 0.0287,
-    "epss_percentile": 0.8767,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261217-004",
     "published_at": "2026-12-17",
     "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
     "summary": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The...",
@@ -1773,66 +1797,6 @@
   {
     "id": "SIG-20261216-001",
     "published_at": "2026-12-16",
-    "title": "CVE-2022-26771: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as...",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2022-26771"
-    ],
-    "epss_score": 0.028,
-    "epss_percentile": 0.8732,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-002",
-    "published_at": "2026-12-16",
-    "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-    "source_name": "CISA KEV",
-    "source_tier": "Official",
-    "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [
-      "CVE-2022-32793"
-    ],
-    "epss_score": 0.0225,
-    "epss_percentile": 0.8398,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-003",
-    "published_at": "2026-12-16",
     "title": "Supporting the UK through the migration to post-quantum cryptography",
     "summary": "How the NCSC will help organisations renew focus on PQC migration.",
     "source_name": "NCSC-UK",
@@ -1849,36 +1813,6 @@
       "Western Europe"
     ],
     "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261216-004",
-    "published_at": "2026-12-16",
-    "title": "What Putin’s history lessons really tell us: interview with Bartłomiej Gajos",
-    "summary": "The Kremlin uses distorted history as strategic communication to justify territorial claims, prepare domestic audiences for conflict, and influence foreign policymakers. The narratives target both Russian society and...",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/what-putins-history-lessons-really-tell-us-interview-with-bartlomiej-gajos/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
     "regulations": [
       "NIS2"
     ],
@@ -1950,36 +1884,6 @@
   },
   {
     "id": "SIG-20261211-002",
-    "published_at": "2026-12-11",
-    "title": "Putin’s Direct Line: scripted questions, familiar false claims",
-    "summary": "From promises of victory to claims of Western aggression, Putin’s annual Q&A used familiar manipulation tactics to justify continuing the war.",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/putins-direct-line-scripted-questions-familiar-false-claims/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261211-003",
     "published_at": "2026-12-11",
     "title": "Rossella Marangio and Katarzyna Sidło's Analysis featured in Moroccan and Spanish media",
     "summary": "Rossella Marangio and Katarzyna Sidło's Analysis featured in Moroccan and Spanish media marianna.liana… Fri, 12/11/2026 - 16:01 Rossella Marangio and Katarzyna Sidło's interactive Analysis, 'Levers of influence...",
@@ -2209,36 +2113,6 @@
     "ransomware_known": false
   },
   {
-    "id": "SIG-20261208-002",
-    "published_at": "2026-12-08",
-    "title": "Gathering the lands: five centuries of Russian expansionist ideology",
-    "summary": "Throughout history, Russian rulers have used an arsenal of concepts to justify territorial expansion.",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/gathering-the-lands-five-centuries-of-russian-expansionist-ideology/",
-    "domain": "hybrid_geo",
-    "vectors": [
-      "Influence"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
     "id": "SIG-20261207-001",
     "published_at": "2026-12-07",
     "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
@@ -2270,37 +2144,6 @@
   },
   {
     "id": "SIG-20261207-002",
-    "published_at": "2026-12-07",
-    "title": "The Kremlin’s sporting hypocrisy",
-    "summary": "The European Commission’s proposal for a 22nd sanctions package suggests banning Russian teams and athletes from competing under the Russian flag at events hosted in the EU, restricting Russian sponsorship and...",
-    "source_name": "EUvsDisinfo",
-    "source_tier": "Official",
-    "source_url": "https://euvsdisinfo.eu/the-kremlins-sporting-hypocrisy/",
-    "domain": "defense_reg",
-    "vectors": [
-      "Influence",
-      "Reg/Sanc"
-    ],
-    "sectors": [
-      "Public Admin"
-    ],
-    "theaters": [
-      "EU-Wide"
-    ],
-    "actors": [
-      "Russia / Kremlin"
-    ],
-    "regulations": [
-      "EU Sanctions"
-    ],
-    "exposure": "MODERATE",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261207-003",
     "published_at": "2026-12-07",
     "title": "Impact of AI on Post Quantum Cryptography",
     "summary": "ENISA advocates for strong and trustworthy encryption, as it is a cornerstone of cybersecurity. The Agency has been working together with the European Commission and EU Member States to align the Agreed Cryptographic...",
@@ -2444,34 +2287,6 @@
   },
   {
     "id": "SIG-20261202-001",
-    "published_at": "2026-12-02",
-    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-    "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-    "source_name": "NCSC-UK",
-    "source_tier": "Official",
-    "source_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-    "domain": "cyber_kev",
-    "vectors": [
-      "Cyber/KEV"
-    ],
-    "sectors": [
-      "Digital"
-    ],
-    "theaters": [
-      "Transatlantic / Global"
-    ],
-    "actors": [],
-    "regulations": [
-      "NIS2"
-    ],
-    "exposure": "LOW",
-    "cve_ids": [],
-    "epss_score": null,
-    "epss_percentile": null,
-    "ransomware_known": false
-  },
-  {
-    "id": "SIG-20261202-002",
     "published_at": "2026-12-02",
     "title": "Outsourced IT? Make Cyber Essentials easier",
     "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
