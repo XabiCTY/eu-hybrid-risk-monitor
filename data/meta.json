@@ -1,9 +1,9 @@
 {
-  "last_ingest_utc": "2026-12-31T15:03:27Z",
-  "last_ingest_cet": "2026-12-31 16:03 CET",
-  "signals_total_30d": 79,
+  "last_ingest_utc": "2027-01-01T15:34:38Z",
+  "last_ingest_cet": "2027-01-01 16:34 CET",
+  "signals_total_30d": 85,
   "nis2_exposure_alerts": 8,
-  "hybrid_kinetic_count": 22,
+  "hybrid_kinetic_count": 28,
   "briefs_count": 0,
   "tempo": {
     "by_sector": [
@@ -33,10 +33,10 @@
       },
       {
         "name": "Digital",
-        "count_7d": 31,
+        "count_7d": 27,
         "count_30d": 60,
         "weekly_baseline_30d": 14.0,
-        "delta_pct": 121,
+        "delta_pct": 93,
         "status": "ELEVATED"
       },
       {
@@ -50,20 +50,20 @@
       {
         "name": "Public Admin",
         "count_7d": 1,
-        "count_30d": 13,
-        "weekly_baseline_30d": 3.03,
-        "delta_pct": -67,
+        "count_30d": 19,
+        "weekly_baseline_30d": 4.43,
+        "delta_pct": -77,
         "status": "BASELINE"
       }
     ],
     "by_theater": [
       {
         "name": "EU-Wide",
-        "count_7d": 16,
-        "count_30d": 41,
-        "weekly_baseline_30d": 9.57,
-        "delta_pct": 67,
-        "status": "ELEVATED"
+        "count_7d": 11,
+        "count_30d": 47,
+        "weekly_baseline_30d": 10.97,
+        "delta_pct": 0,
+        "status": "BASELINE"
       },
       {
         "name": "Baltics & Nordics",
@@ -107,10 +107,10 @@
       },
       {
         "name": "Transatlantic / Global",
-        "count_7d": 16,
+        "count_7d": 17,
         "count_30d": 34,
         "weekly_baseline_30d": 7.93,
-        "delta_pct": 102,
+        "delta_pct": 114,
         "status": "ELEVATED"
       }
     ]
@@ -118,7 +118,7 @@
   "top_actors_30d": [
     {
       "name": "Russia / Kremlin",
-      "count": 3
+      "count": 9
     },
     {
       "name": "China / PRC",
@@ -170,9 +170,9 @@
       "name": "EUvsDisinfo",
       "tier": "Official",
       "url": "https://euvsdisinfo.eu/feed/",
-      "status": "ERROR",
-      "items_ingested": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://euvsdisinfo.eu/feed/"
+      "status": "OK",
+      "items_ingested": 6,
+      "error": null
     },
     {
       "name": "EUISS",
